@@ -205,8 +205,6 @@ section { padding: 96px 24px; }
 .schematic .links path:nth-child(3) { animation-delay: 0.16s; }
 .schematic .links path:nth-child(4) { animation-delay: 0.24s; }
 .schematic .links path:nth-child(5) { animation-delay: 0.32s; }
-.schematic .links path:nth-child(6) { animation-delay: 0.4s; }
-.schematic .links path:nth-child(7) { animation-delay: 0.48s; }
 
 @keyframes draw { to { stroke-dashoffset: 0; } }
 
@@ -242,6 +240,13 @@ section { padding: 96px 24px; }
 .schematic .node-interactive:hover text {
   fill: var(--accent);
 }
+.schematic .product-node-link { cursor: pointer; text-decoration: none; }
+.schematic .product-node-link:focus-visible { outline: none; }
+.schematic .product-node-link:focus-visible .node circle {
+  stroke: var(--accent);
+  fill: var(--accent-soft);
+}
+.schematic .product-node-link:focus-visible .node text { fill: var(--accent); }
 
 @media (max-width: 900px) {
   .home-inner { grid-template-columns: 1fr; }

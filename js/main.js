@@ -20,22 +20,49 @@ if (toggle && nav) {
   }));
 }
 
-// Scroll-spy for active nav link
+// Keep the active section link in sync with scrolling and direct navigation.
 const sections = document.querySelectorAll('section[id]');
 const navLinks = document.querySelectorAll('#site-nav a');
 
 if (sections.length && navLinks.length) {
-  const spy = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        navLinks.forEach(l => l.classList.remove('active'));
-        const link = document.querySelector(`#site-nav a[href="#${entry.target.id}"]`);
-        if (link) link.classList.add('active');
-      }
-    });
-  }, { rootMargin: '-40% 0px -55% 0px' });
+  const sectionLinks = Array.from(navLinks).filter(link =>
+    link.getAttribute('href')?.startsWith('#')
+  );
 
-  sections.forEach(s => spy.observe(s));
+  if (sectionLinks.length) {
+    const setActiveLink = (id) => {
+      const activeLink = sectionLinks.find(link => link.getAttribute('href') === `#${id}`);
+      if (!activeLink) return;
+      sectionLinks.forEach(link => link.classList.toggle('active', link === activeLink));
+    };
+
+    const updateActiveLink = () => {
+      const atPageBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      let currentSection = sections[0];
+
+      if (atPageBottom) {
+        currentSection = sections[sections.length - 1];
+      } else {
+        const activationPoint = window.innerHeight * 0.35;
+        sections.forEach(section => {
+          if (section.getBoundingClientRect().top <= activationPoint) currentSection = section;
+        });
+      }
+
+      setActiveLink(currentSection.id);
+    };
+
+    sectionLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        const sectionId = link.getAttribute('href').slice(1);
+        setActiveLink(sectionId);
+      });
+    });
+
+    window.addEventListener('scroll', updateActiveLink, { passive: true });
+    window.addEventListener('resize', updateActiveLink);
+    updateActiveLink();
+  }
 }
 
 // Smart email link handler

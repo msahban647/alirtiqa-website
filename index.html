@@ -55,8 +55,8 @@
         </div>
         <dl class="home-stats">
           <div>
-            <dt>Products shipped</dt>
-            <dd>7</dd>
+            <dt>Products listed</dt>
+            <dd>5</dd>
           </div>
           <div>
             <dt>Build approach</dt>
@@ -69,8 +69,10 @@
         </dl>
       </div>
 
-      <div class="home-diagram" aria-hidden="true">
-        <svg viewBox="0 0 560 520" class="schematic">
+      <div class="home-diagram">
+        <svg viewBox="0 0 560 520" class="schematic" role="group" aria-labelledby="product-diagram-title product-diagram-description">
+          <title id="product-diagram-title">Al-Irtiqa product links</title>
+          <desc id="product-diagram-description">Select one of the five product circles around the Al-Irtiqa core to open its details page.</desc>
           <defs>
             <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
               <path d="M 28 0 L 0 0 0 28" fill="none" stroke="var(--grid-line)" stroke-width="1" />
@@ -79,13 +81,11 @@
           <rect x="0" y="0" width="560" height="520" fill="url(#grid)" />
 
           <g class="links">
-            <path d="M280,260 L120,70" />
-            <path d="M280,260 L440,70" />
-            <path d="M280,260 L60,220" />
-            <path d="M280,260 L500,220" />
-            <path d="M280,260 L100,420" />
-            <path d="M280,260 L280,470" />
-            <path d="M280,260 L460,420" />
+            <path d="M280,260 L280,55" />
+            <path d="M280,260 L475,197" />
+            <path d="M280,260 L400,426" />
+            <path d="M280,260 L160,426" />
+            <path d="M280,260 L85,197" />
           </g>
 
           <g class="core">
@@ -94,29 +94,23 @@
             <text x="280" y="272">CORE</text>
           </g>
 
-          <g class="node" transform="translate(120,70)">
-            <circle r="26" /><text y="5">HTL</text>
-          </g>
-          <a href="pages/trading-inventory.html" title="Explore Trading &amp; Inventory ERP System" style="cursor: pointer;">
-            <g class="node node-interactive" transform="translate(440,70)">
+          <a class="product-node-link" href="pages/trading-inventory.html" aria-label="Open Trading and Inventory ERP details">
+            <g class="node node-interactive" transform="translate(280,55)">
               <circle r="26" /><text y="5">ERP</text>
             </g>
           </a>
-          <g class="node" transform="translate(60,220)">
-            <circle r="26" /><text y="5">TVL</text>
-          </g>
-          <g class="node" transform="translate(500,220)">
-            <circle r="26" /><text y="5">QRB</text>
-          </g>
-          <g class="node" transform="translate(100,420)">
-            <circle r="26" /><text y="5">ATD</text>
-          </g>
-          <g class="node" transform="translate(280,470)">
-            <circle r="26" /><text y="5">BKP</text>
-          </g>
-          <g class="node" transform="translate(460,420)">
-            <circle r="26" /><text y="5">MDS</text>
-          </g>
+          <a class="product-node-link" href="pages/qurbani-management.html" aria-label="Open Qurbani Management Software details">
+            <g class="node node-interactive" transform="translate(475,197)"><circle r="26" /><text y="5">QRB</text></g>
+          </a>
+          <a class="product-node-link" href="pages/madarsa-management.html" aria-label="Open Madarsa Management System details">
+            <g class="node node-interactive" transform="translate(400,426)"><circle r="26" /><text y="5">MDS</text></g>
+          </a>
+          <a class="product-node-link" href="pages/database-backup-restore.html" aria-label="Open Database Backup and Restore Utility details">
+            <g class="node node-interactive" transform="translate(160,426)"><circle r="26" /><text y="5">BKP</text></g>
+          </a>
+          <a class="product-node-link" href="pages/employee-attendance.html" aria-label="Open Employee Attendance System details">
+            <g class="node node-interactive" transform="translate(85,197)"><circle r="26" /><text y="5">ATD</text></g>
+          </a>
         </svg>
       </div>
     </div>
@@ -167,7 +161,7 @@
   <section id="products">
     <div class="section-head">
       <h2>Our products</h2>
-      <p>Seven products, each built for a specific business need and proven in real use.</p>
+      <p>Five products, each built for a specific business need and proven in real use.</p>
     </div>
 
     <div class="module-list">
