@@ -95,9 +95,14 @@ faqItems.forEach(item => {
   if (btn) {
     btn.addEventListener('click', () => {
       const isOpen = item.classList.contains('open');
-      faqItems.forEach(i => i.classList.remove('open'));
+      faqItems.forEach(i => {
+        i.classList.remove('open');
+        const question = i.querySelector('.faq-question');
+        if (question) question.setAttribute('aria-expanded', 'false');
+      });
       if (!isOpen) {
         item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
       }
     });
   }
