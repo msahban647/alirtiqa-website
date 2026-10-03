@@ -15,6 +15,7 @@
 /* Breadcrumbs */
 .breadcrumb-nav {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 8px;
   font-family: var(--mono);
@@ -52,6 +53,8 @@
 
 .hero-badge {
   display: inline-flex;
+  flex-wrap: wrap;
+  max-width: 100%;
   align-items: center;
   gap: 8px;
   background: var(--accent-soft);

@@ -17,15 +17,27 @@ const toggle = document.getElementById('nav-toggle');
 const nav = document.getElementById('site-nav');
 
 if (toggle && nav) {
+  const closeMenu = () => {
+    nav.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  };
+
   toggle.addEventListener('click', () => {
     const open = nav.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', open);
+    toggle.setAttribute('aria-expanded', String(open));
   });
 
-  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-    nav.classList.remove('open');
-    toggle.setAttribute('aria-expanded', false);
-  }));
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && nav.classList.contains('open')) {
+      closeMenu();
+      toggle.focus();
+    }
+  });
+  document.addEventListener('click', event => {
+    if (nav.classList.contains('open') && !event.target.closest('#site-header')) closeMenu();
+  });
+  window.matchMedia('(min-width: 781px)').addEventListener?.('change', closeMenu);
 }
 
 // Keep the active section link in sync with scrolling and direct navigation.
@@ -67,7 +79,17 @@ if (sections.length && navLinks.length) {
       });
     });
 
-    window.addEventListener('scroll', updateActiveLink, { passive: true });
+    let activeLinkUpdatePending = false;
+    const scheduleActiveLinkUpdate = () => {
+      if (activeLinkUpdatePending) return;
+      activeLinkUpdatePending = true;
+      window.requestAnimationFrame(() => {
+        updateActiveLink();
+        activeLinkUpdatePending = false;
+      });
+    };
+
+    window.addEventListener('scroll', scheduleActiveLinkUpdate, { passive: true });
     window.addEventListener('resize', updateActiveLink);
     updateActiveLink();
   }

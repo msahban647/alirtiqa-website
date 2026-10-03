@@ -30,13 +30,13 @@
         <img src="../images/logo.png" alt="Al-Irtiqa Developers" class="brand-mark">
         <span class="brand-text">Al-Irtiqa<em>Developers</em></span>
       </a>
-      <nav id="site-nav">
+      <nav id="site-nav" aria-label="Primary navigation">
         <a href="../index.html#home">Home</a>
         <a href="../index.html#about">About</a>
         <a href="../index.html#products" class="active">Products</a>
         <a href="../index.html#contact">Contact</a>
       </nav>
-      <button id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <button id="nav-toggle" aria-label="Toggle menu" aria-controls="site-nav" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -215,7 +215,7 @@
                 <circle cx="11" cy="11" r="8"></circle>
                 <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
               </svg>
-              <input type="text" id="feature-search" placeholder="Search features (e.g. salesman, ledger, whatsapp, invoice, recovery)..."
+              <input type="search" id="feature-search" placeholder="Search features (e.g. salesman, ledger, whatsapp, invoice, recovery)..."
                 aria-label="Search features">
             </div>
             <div class="feature-counter">
@@ -689,11 +689,11 @@
           <div class="cta-actions">
             <a href="https://wa.me/923488061647?text=Hi+Al-Irtiqa+Developers%2C+I+want+to+schedule+a+live+demo+of+your+Trading+%26+Inventory+ERP+System."
               target="_blank" class="btn btn-wa btn-icon">
-              <img src="../images/whatsapp.png" alt="WhatsApp Icon">
+              <img src="../images/whatsapp.png" alt="WhatsApp Icon" loading="lazy" decoding="async">
               <span>Chat on WhatsApp: +92 348 8061647</span>
             </a>
             <a href="mailto:alirtiqadevelopers@gmail.com?subject=Trading%20ERP%20Demo%20Inquiry" class="btn btn-ghost btn-icon email-link" title="Send email inquiry">
-              <img src="../images/mail.png" alt="Email Icon">
+              <img src="../images/mail.png" alt="Email Icon" loading="lazy" decoding="async">
               <span>Send Email Inquiry</span>
             </a>
           </div>
