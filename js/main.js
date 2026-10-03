@@ -4,6 +4,14 @@ if (yearEl) {
   yearEl.textContent = new Date().getFullYear();
 }
 
+// Give the sticky header a quiet surface cue after leaving the top of the page.
+const siteHeader = document.getElementById('site-header');
+if (siteHeader) {
+  const updateHeader = () => siteHeader.classList.toggle('is-scrolled', window.scrollY > 12);
+  updateHeader();
+  window.addEventListener('scroll', updateHeader, { passive: true });
+}
+
 // Mobile nav toggle
 const toggle = document.getElementById('nav-toggle');
 const nav = document.getElementById('site-nav');
