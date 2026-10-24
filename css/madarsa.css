@@ -1,5 +1,5 @@
 /* Madarsa Management product page refinements */
-.madarsa-page .hero-visual-card { border-top: 2px solid #79b99a; }
+.madarsa-page .hero-visual-card { border-top: 2px solid var(--accent); }
 .product-page .faq-list { display: grid; gap: 12px; }
 .product-page .faq-item {
   background: var(--bg-raised);

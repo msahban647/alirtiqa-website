@@ -58,7 +58,7 @@
   align-items: center;
   gap: 8px;
   background: var(--accent-soft);
-  border: 1px solid rgba(227, 168, 87, 0.35);
+  border: 1px solid rgba(53, 221, 226, 0.35);
   padding: 6px 14px;
   border-radius: 999px;
   font-family: var(--mono);
@@ -171,7 +171,7 @@
   right: 0;
   width: 200px;
   height: 200px;
-  background: radial-gradient(circle, rgba(227, 168, 87, 0.12) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(53, 221, 226, 0.12) 0%, transparent 70%);
   pointer-events: none;
 }
 
@@ -400,7 +400,7 @@
 
 .cat-btn.active {
   background: var(--accent);
-  color: #101a14;
+  color: #06141D;
   border-color: var(--accent);
   font-weight: 600;
 }
@@ -424,7 +424,7 @@
 }
 
 .feature-card:hover {
-  border-color: rgba(227, 168, 87, 0.4);
+  border-color: rgba(53, 221, 226, 0.4);
   transform: translateY(-2px);
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
 }
@@ -442,7 +442,7 @@
   font-weight: 600;
   color: var(--accent);
   background: var(--accent-soft);
-  border: 1px solid rgba(227, 168, 87, 0.3);
+  border: 1px solid rgba(53, 221, 226, 0.3);
   padding: 3px 9px;
   border-radius: 4px;
 }
@@ -576,8 +576,8 @@
 
 /* CTA Showcase Box */
 .cta-banner {
-  background: linear-gradient(135deg, #13271e, #0e1d17);
-  border: 1px solid rgba(227, 168, 87, 0.3);
+  background: linear-gradient(135deg, #102B40, #0A1B2B);
+  border: 1px solid rgba(53, 221, 226, 0.3);
   border-radius: 12px;
   padding: 48px;
   text-align: center;
@@ -594,7 +594,7 @@
   transform: translateX(-50%);
   width: 320px;
   height: 160px;
-  background: radial-gradient(circle, rgba(227, 168, 87, 0.15) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(53, 221, 226, 0.15) 0%, transparent 70%);
   pointer-events: none;
 }
 
