@@ -114,3 +114,70 @@ document.querySelectorAll('.email-link').forEach(link => {
     }
   });
 });
+
+// Quick Inquiry Form handler (FormSubmit / Formspree compatible)
+const inquiryForm = document.getElementById('quick-inquiry-form');
+if (inquiryForm) {
+  const statusEl = document.getElementById('form-status');
+  const submitBtn = inquiryForm.querySelector('button[type="submit"]');
+
+  inquiryForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const isUrdu = document.documentElement.lang === 'ur';
+    const endpoint = inquiryForm.getAttribute('action') || '';
+
+    if (statusEl) {
+      statusEl.classList.remove('is-error');
+      statusEl.textContent = isUrdu ? 'بھیجا جا رہا ہے...' : 'Sending inquiry...';
+    }
+    if (submitBtn) submitBtn.disabled = true;
+
+    try {
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(inquiryForm)
+      });
+
+      if (res.ok) {
+        inquiryForm.reset();
+        if (statusEl) {
+          statusEl.textContent = isUrdu
+            ? 'شکریہ! آپ کی انکوائری موصول ہو گئی ہے، ہم جلد رابطہ کریں گے۔'
+            : 'Thank you! Your inquiry has been sent. We will reply shortly.';
+        }
+      } else {
+        throw new Error('Request failed');
+      }
+    } catch (err) {
+      if (statusEl) {
+        statusEl.classList.add('is-error');
+        statusEl.textContent = isUrdu
+          ? 'ارسال میں مسئلہ پیش آیا۔ براہِ کرم واٹس ایپ یا ای میل کے ذریعے رابطہ کریں۔'
+          : 'Could not submit right now. Please reach us directly via WhatsApp or Email.';
+      }
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
+    }
+  });
+}
+
+// FAQ Accordion
+const faqItems = document.querySelectorAll('.faq-item');
+faqItems.forEach(item => {
+  const btn = item.querySelector('.faq-question');
+  if (btn) {
+    btn.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      faqItems.forEach(i => {
+        i.classList.remove('open');
+        const q = i.querySelector('.faq-question');
+        if (q) q.setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  }
+});

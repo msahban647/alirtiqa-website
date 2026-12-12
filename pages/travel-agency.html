@@ -5,132 +5,157 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Travel Agency ERP | Al-Irtiqa Developers</title>
   <meta name="description" content="Manage flight ticketing, Hajj and Umrah packages, travel operations, and branch accounting with Travel Agency ERP." />
+  <!-- Canonical & Open Graph / Twitter Meta Tags -->
+  <link rel="canonical" href="https://alirtiqa.pk/pages/travel-agency.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Al-Irtiqa Developers" />
+  <meta property="og:title" content="Travel Agency ERP | Al-Irtiqa Developers" />
+  <meta property="og:description" content="Manage flight ticketing, Hajj and Umrah packages, travel operations, and branch accounting with Travel Agency ERP." />
+  <meta property="og:url" content="https://alirtiqa.pk/pages/travel-agency.html" />
+  <meta property="og:image" content="https://alirtiqa.pk/images/logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Travel Agency ERP | Al-Irtiqa Developers" />
+  <meta name="twitter:description" content="Manage flight ticketing, Hajj and Umrah packages, travel operations, and branch accounting with Travel Agency ERP." />
+  <meta name="twitter:image" content="https://alirtiqa.pk/images/logo.png" />
   <link rel="icon" type="image/png" href="../images/logo.png" />
   <link rel="apple-touch-icon" href="../images/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var t = localStorage.getItem('alirtiqa_theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+      var l = localStorage.getItem('alirtiqa_lang') || 'en';
+      document.documentElement.lang = l;
+      document.documentElement.dir = l === 'ur' ? 'rtl' : 'ltr';
+    })();
+  </script>
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/trading.css">
 </head>
 <body>
   <header id="site-header">
     <div class="header-inner">
-      <a href="../index.html#home" class="brand" title="Al-Irtiqa Developers Home">
+      <a href="../index.html#home" class="brand" title="Al-Irtiqa Developers Home" data-i18n-title="brand.title">
         <img src="../images/logo.png" alt="Al-Irtiqa Developers" class="brand-mark">
-        <span class="brand-text">Al-Irtiqa<em>Developers</em></span>
+        <span class="brand-text" data-i18n-html="brand.html">Al-Irtiqa<em>Developers</em></span>
       </a>
       <nav id="site-nav" aria-label="Primary navigation">
-        <a href="../index.html#home">Home</a>
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#products" class="active">Products</a>
-        <a href="../index.html#contact">Contact</a>
+        <a href="../index.html#home" data-i18n="nav.home">Home</a>
+        <a href="../index.html#about" data-i18n="nav.about">About</a>
+        <a href="../index.html#products" class="active" data-i18n="nav.products">Products</a>
+        <a href="../index.html#contact" data-i18n="nav.contact">Contact</a>
       </nav>
-      <button id="nav-toggle" aria-label="Toggle menu" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+            <div class="header-controls">
+        <button id="theme-toggle" class="header-control-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"></button>
+        <button id="lang-toggle" class="header-control-btn" type="button" aria-label="Switch language to Urdu" title="اردو میں دیکھیں">اردو</button>
+        <button id="nav-toggle" aria-label="Toggle menu" data-i18n-aria="nav.toggle" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
     </div>
   </header>
 
   <main class="product-page">
     <div class="product-container">
       <nav class="breadcrumb-nav" aria-label="Breadcrumb">
-        <a href="../index.html">Home</a><span class="sep">/</span><a href="../index.html#products">Products</a><span class="sep">/</span><span class="current" aria-current="page">Travel Agency ERP</span>
+        <a href="../index.html" data-i18n="breadcrumb.home">Home</a><span class="sep">/</span><a href="../index.html#products" data-i18n="breadcrumb.products">Products</a><span class="sep">/</span><span class="current" aria-current="page" data-i18n="trv.current">Travel Agency ERP</span>
       </nav>
 
       <section class="product-hero" id="overview">
         <div class="hero-left">
-          <div class="hero-badge"><span class="pulse-dot"></span><span>TRAVEL OPERATIONS &amp; ACCOUNTING</span></div>
-          <h1>Travel Agency ERP</h1>
-          <p class="hero-desc">Record flight bookings and tickets, manage Hajj and Umrah groups from registration through departure, and follow invoices, collections and supplier costs into the ledger. Teams can switch between branches and work in English or Urdu on desktop or mobile.</p>
+          <div class="hero-badge"><span class="pulse-dot"></span><span data-i18n="trv.badge">TRAVEL OPERATIONS &amp; ACCOUNTING</span></div>
+          <h1 data-i18n="trv.h1">Travel Agency ERP</h1>
+          <p class="hero-desc" data-i18n="trv.desc">Record flight bookings and tickets, manage Hajj and Umrah groups from registration through departure, and follow invoices, collections and supplier costs into the ledger. Teams can switch between branches and work in English or Urdu on desktop or mobile.</p>
           <div class="hero-buttons">
-            <a href="#features" class="btn btn-primary">Explore system functions</a>
-            <a href="../index.html#contact" class="btn btn-ghost">Contact us</a>
+            <a href="#features" class="btn btn-primary" data-i18n="trv.btnExplore">Explore system functions</a>
+            <a href="../index.html#contact" class="btn btn-ghost" data-i18n="trv.btnContact">Contact us</a>
           </div>
         </div>
         <aside class="hero-visual-card" aria-labelledby="at-a-glance">
           <div class="card-header-bar">
-            <div class="product-icon-brand"><div class="title" id="at-a-glance">Travel Agency ERP at a glance</div></div>
+            <div class="product-icon-brand"><div class="title" id="at-a-glance" data-i18n="trv.glance">Travel Agency ERP at a glance</div></div>
           </div>
           <div class="hero-flow-list">
-            <div class="flow-step"><div class="flow-step-text"><strong>Flight ticketing</strong><span>Build itineraries, record issued tickets, and manage reissues and refunds.</span></div></div>
-            <div class="flow-step"><div class="flow-step-text"><strong>Hajj &amp; Umrah operations</strong><span>Organize packages, register pilgrims, and coordinate hotels, transport and visas.</span></div></div>
-            <div class="flow-step"><div class="flow-step-text"><strong>Branch accounting</strong><span>Record invoices, payments and commissions, and review ledgers and financial reports.</span></div></div>
+            <div class="flow-step"><div class="flow-step-text"><strong data-i18n="trv.g1.t">Flight ticketing</strong><span data-i18n="trv.g1.d">Build itineraries, record issued tickets, and manage reissues and refunds.</span></div></div>
+            <div class="flow-step"><div class="flow-step-text"><strong data-i18n="trv.g2.t">Hajj &amp; Umrah operations</strong><span data-i18n="trv.g2.d">Organize packages, register pilgrims, and coordinate hotels, transport and visas.</span></div></div>
+            <div class="flow-step"><div class="flow-step-text"><strong data-i18n="trv.g3.t">Branch accounting</strong><span data-i18n="trv.g3.d">Record invoices, payments and commissions, and review ledgers and financial reports.</span></div></div>
           </div>
         </aside>
       </section>
 
       <section class="page-section" id="features" aria-labelledby="features-title">
         <div class="page-section-head">
-          <h2 id="features-title">Travel Agency ERP features</h2>
+          <h2 id="features-title" data-i18n="trv.fTitle">Travel Agency ERP features</h2>
         </div>
         <nav class="hero-buttons" aria-label="Feature sections">
-          <a class="btn btn-ghost" href="#ticketing">Flight Ticketing</a>
-          <a class="btn btn-ghost" href="#pilgrimage">Hajj &amp; Umrah</a>
-          <a class="btn btn-ghost" href="#accounting">Accounting &amp; Reports</a>
-          <a class="btn btn-ghost" href="#workspace">Branch Workspace</a>
+          <a class="btn btn-ghost" href="#ticketing" data-i18n="trv.navTicketing">Flight Ticketing</a>
+          <a class="btn btn-ghost" href="#pilgrimage" data-i18n="trv.navPilgrimage">Hajj &amp; Umrah</a>
+          <a class="btn btn-ghost" href="#accounting" data-i18n="trv.navAccounting">Accounting &amp; Reports</a>
+          <a class="btn btn-ghost" href="#workspace" data-i18n="trv.navWorkspace">Branch Workspace</a>
         </nav>
       </section>
 
       <section class="page-section" id="ticketing" aria-labelledby="ticketing-title">
         <div class="page-section-head">
-          <span class="section-kicker">Flight Ticketing</span>
-          <h2 id="ticketing-title">From itinerary to issued ticket</h2>
-          <p>Follow the booking from the initial quote through customer billing, supplier settlement and post-ticket changes.</p>
+          <span class="section-kicker" data-i18n="trv.t.k">Flight Ticketing</span>
+          <h2 id="ticketing-title" data-i18n="trv.t.h">From itinerary to issued ticket</h2>
+          <p data-i18n="trv.t.p">Follow the booking from the initial quote through customer billing, supplier settlement and post-ticket changes.</p>
         </div>
         <div class="features-grid">
             <article class="feature-card">
-              <h3>Flight itineraries &amp; PNRs</h3>
-              <p>Build a draft booking from an existing customer, their travelers, and your vendor and aviation directories. Keep the quote and itinerary together before recording the issued tickets.</p>
+              <h3 data-i18n="trv.t1.h">Flight itineraries &amp; PNRs</h3>
+              <p data-i18n="trv.t1.p">Build a draft booking from an existing customer, their travelers, and your vendor and aviation directories. Keep the quote and itinerary together before recording the issued tickets.</p>
               <ul class="highlight-list">
-                <li>Record the quoted fare and any supplied PNR.</li>
-                <li>Capture airline, airports and UTC departure and arrival times for each segment.</li>
+                <li data-i18n="trv.t1.l1">Record the quoted fare and any supplied PNR.</li>
+                <li data-i18n="trv.t1.l2">Capture airline, airports and UTC departure and arrival times for each segment.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Ticket records &amp; e-tickets</h3>
-              <p>Record the ticket numbers issued by your supplier against the travelers on a booking. Open an A4 e-ticket for each traveler with their current itinerary and ticket status.</p>
+              <h3 data-i18n="trv.t2.h">Ticket records &amp; e-tickets</h3>
+              <p data-i18n="trv.t2.p">Record the ticket numbers issued by your supplier against the travelers on a booking. Open an A4 e-ticket for each traveler with their current itinerary and ticket status.</p>
               <ul class="highlight-list">
-                <li>Print or save an e-ticket as PDF.</li>
-                <li>Reissued tickets show the latest replacement number and itinerary.</li>
+                <li data-i18n="trv.t2.l1">Print or save an e-ticket as PDF.</li>
+                <li data-i18n="trv.t2.l2">Reissued tickets show the latest replacement number and itinerary.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Customer invoices &amp; receipt allocation</h3>
-              <p>Post the flight invoice in your organization’s base currency and apply existing customer receipts to it. Review the billing entry from the customer ledger.</p>
+              <h3 data-i18n="trv.t3.h">Customer invoices &amp; receipt allocation</h3>
+              <p data-i18n="trv.t3.p">Post the flight invoice in your organization’s base currency and apply existing customer receipts to it. Review the billing entry from the customer ledger.</p>
               <ul class="highlight-list">
-                <li>Print the invoice and receipt from dedicated document views.</li>
-                <li>Follow linked journals and reversals from the ledger.</li>
+                <li data-i18n="trv.t3.l1">Print the invoice and receipt from dedicated document views.</li>
+                <li data-i18n="trv.t3.l2">Follow linked journals and reversals from the ledger.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Vendor bills &amp; gross profit</h3>
-              <p>Post the supplier’s cost as a vendor bill and apply matching vendor payments. The booking shows gross profit using posted sales and vendor costs.</p>
+              <h3 data-i18n="trv.t4.h">Vendor bills &amp; gross profit</h3>
+              <p data-i18n="trv.t4.p">Post the supplier’s cost as a vendor bill and apply matching vendor payments. The booking shows gross profit using posted sales and vendor costs.</p>
               <ul class="highlight-list">
-                <li>Review vendor bills and reversals in the vendor ledger.</li>
-                <li>Print the vendor bill and track the effect of supplier credits on net booking cost.</li>
+                <li data-i18n="trv.t4.l1">Review vendor bills and reversals in the vendor ledger.</li>
+                <li data-i18n="trv.t4.l2">Print the vendor bill and track the effect of supplier credits on net booking cost.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Cancellations, voids &amp; refunds</h3>
-              <p>Record supplier-confirmed ticket cancellations or voids. For a posted customer invoice, record the confirmed credit or payout. Record supplier refunds separately against vendor costs.</p>
+              <h3 data-i18n="trv.t5.h">Cancellations, voids &amp; refunds</h3>
+              <p data-i18n="trv.t5.p">Record supplier-confirmed ticket cancellations or voids. For a posted customer invoice, record the confirmed credit or payout. Record supplier refunds separately against vendor costs.</p>
               <ul class="highlight-list">
-                <li>Apply customer receipts or vendor payments before returning amounts already paid.</li>
-                <li>Review the resulting ledger movements and print refund receipts.</li>
+                <li data-i18n="trv.t5.l1">Apply customer receipts or vendor payments before returning amounts already paid.</li>
+                <li data-i18n="trv.t5.l2">Review the resulting ledger movements and print refund receipts.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Ticket reissues &amp; fare adjustments</h3>
-              <p>Record a replacement ticket issued by the supplier. Update the affected traveler’s itinerary and capture the fare difference, penalty and service fee.</p>
+              <h3 data-i18n="trv.t6.h">Ticket reissues &amp; fare adjustments</h3>
+              <p data-i18n="trv.t6.p">Record a replacement ticket issued by the supplier. Update the affected traveler’s itinerary and capture the fare difference, penalty and service fee.</p>
               <ul class="highlight-list">
-                <li>Post positive net charges to an adjustment invoice when billing access and an active original invoice are available.</li>
-                <li>Open the reissue history to review the replacement itinerary, journal and linked receipts.</li>
+                <li data-i18n="trv.t6.l1">Post positive net charges to an adjustment invoice when billing access and an active original invoice are available.</li>
+                <li data-i18n="trv.t6.l2">Open the reissue history to review the replacement itinerary, journal and linked receipts.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Flight passenger manifest</h3>
-              <p>Look up passengers by flight number and UTC departure date for the selected branch. The manifest follows each passenger’s latest itinerary.</p>
+              <h3 data-i18n="trv.t7.h">Flight passenger manifest</h3>
+              <p data-i18n="trv.t7.p">Look up passengers by flight number and UTC departure date for the selected branch. The manifest follows each passenger’s latest itinerary.</p>
               <ul class="highlight-list">
-                <li>See the current ticket number and status, including cancelled and voided tickets.</li>
-                <li>Print or save the matching manifest as PDF.</li>
+                <li data-i18n="trv.t7.l1">See the current ticket number and status, including cancelled and voided tickets.</li>
+                <li data-i18n="trv.t7.l2">Print or save the matching manifest as PDF.</li>
               </ul>
             </article>
         </div>
@@ -138,89 +163,89 @@
 
       <section class="page-section" id="pilgrimage" aria-labelledby="pilgrimage-title">
         <div class="page-section-head">
-          <span class="section-kicker">Hajj &amp; Umrah</span>
-          <h2 id="pilgrimage-title">Plan packages and prepare groups for departure</h2>
-          <p>Coordinate registrations, collections, accommodations, transport and documents from the group record.</p>
+          <span class="section-kicker" data-i18n="trv.p.k">Hajj &amp; Umrah</span>
+          <h2 id="pilgrimage-title" data-i18n="trv.p.h">Plan packages and prepare groups for departure</h2>
+          <p data-i18n="trv.p.p">Coordinate registrations, collections, accommodations, transport and documents from the group record.</p>
         </div>
         <div class="features-grid">
             <article class="feature-card">
-              <h3>Packages &amp; departure groups</h3>
-              <p>Create Hajj or Umrah packages with travel dates, pilgrim capacity, base-currency pricing and notes. Set up each departure group within its package’s travel window.</p>
+              <h3 data-i18n="trv.p1.h">Packages &amp; departure groups</h3>
+              <p data-i18n="trv.p1.p">Create Hajj or Umrah packages with travel dates, pilgrim capacity, base-currency pricing and notes. Set up each departure group within its package’s travel window.</p>
               <ul class="highlight-list">
-                <li>Set group dates, capacity and an optional group leader.</li>
-                <li>Track each group from planning and confirmation through departure, completion or cancellation.</li>
+                <li data-i18n="trv.p1.l1">Set group dates, capacity and an optional group leader.</li>
+                <li data-i18n="trv.p1.l2">Track each group from planning and confirmation through departure, completion or cancellation.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Pilgrim registration &amp; capacity</h3>
-              <p>Register existing travelers in a planned or confirmed group. Use the roster to see who is registered and how many places remain.</p>
+              <h3 data-i18n="trv.p2.h">Pilgrim registration &amp; capacity</h3>
+              <p data-i18n="trv.p2.p">Register existing travelers in a planned or confirmed group. Use the roster to see who is registered and how many places remain.</p>
               <ul class="highlight-list">
-                <li>Capacity checks prevent overbooking.</li>
-                <li>Removing an eligible registration releases a place. Historical rosters remain available after departure.</li>
+                <li data-i18n="trv.p2.l1">Capacity checks prevent overbooking.</li>
+                <li data-i18n="trv.p2.l2">Removing an eligible registration releases a place. Historical rosters remain available after departure.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Advances, installments &amp; collections</h3>
-              <p>Agree the package price per pilgrim, then split it into an advance and dated installments. Apply posted customer receipts to track collections against the plan.</p>
+              <h3 data-i18n="trv.p3.h">Advances, installments &amp; collections</h3>
+              <p data-i18n="trv.p3.p">Agree the package price per pilgrim, then split it into an advance and dated installments. Apply posted customer receipts to track collections against the plan.</p>
               <ul class="highlight-list">
-                <li>Receipts cover the advance and earliest installments first.</li>
-                <li>See paid, remaining and overdue amounts. Receipt releases and reversals update the balance.</li>
+                <li data-i18n="trv.p3.l1">Receipts cover the advance and earliest installments first.</li>
+                <li data-i18n="trv.p3.l2">See paid, remaining and overdue amounts. Receipt releases and reversals update the balance.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Hotel inventory &amp; dated stays</h3>
-              <p>Maintain a hotel and physical room catalog, reserve rooms for specific dates and assign pilgrims to numbered beds. Use several hotels for different legs of the same trip.</p>
+              <h3 data-i18n="trv.p4.h">Hotel inventory &amp; dated stays</h3>
+              <p data-i18n="trv.p4.p">Maintain a hotel and physical room catalog, reserve rooms for specific dates and assign pilgrims to numbered beds. Use several hotels for different legs of the same trip.</p>
               <ul class="highlight-list">
-                <li>Availability checks prevent overlapping reservations for the same physical room across branches.</li>
-                <li>Group records retain the hotel, room and bed details for each stay.</li>
+                <li data-i18n="trv.p4.l1">Availability checks prevent overlapping reservations for the same physical room across branches.</li>
+                <li data-i18n="trv.p4.l2">Group records retain the hotel, room and bed details for each stay.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Transport seats &amp; room allocations</h3>
-              <p>Set up vehicles with numbered seats and assign or move registered pilgrims. For manual accommodation, create rooms with numbered beds.</p>
+              <h3 data-i18n="trv.p5.h">Transport seats &amp; room allocations</h3>
+              <p data-i18n="trv.p5.p">Set up vehicles with numbered seats and assign or move registered pilgrims. For manual accommodation, create rooms with numbered beds.</p>
               <ul class="highlight-list">
-                <li>Find unassigned pilgrims and release or move their places as needed.</li>
-                <li>Occupancy checks prevent two pilgrims from holding the same place.</li>
+                <li data-i18n="trv.p5.l1">Find unassigned pilgrims and release or move their places as needed.</li>
+                <li data-i18n="trv.p5.l2">Occupancy checks prevent two pilgrims from holding the same place.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Group manifest &amp; allocation gaps</h3>
-              <p>Review the full pilgrim roster with hotel stays, beds, vehicles and seats. Use filters to find pilgrims missing accommodation or transport.</p>
+              <h3 data-i18n="trv.p6.h">Group manifest &amp; allocation gaps</h3>
+              <p data-i18n="trv.p6.p">Review the full pilgrim roster with hotel stays, beds, vehicles and seats. Use filters to find pilgrims missing accommodation or transport.</p>
               <ul class="highlight-list">
-                <li>Dated accommodation checks flag gaps across the group’s reserved nights.</li>
-                <li>Print the manifest in landscape or export matching rows to Excel.</li>
+                <li data-i18n="trv.p6.l1">Dated accommodation checks flag gaps across the group’s reserved nights.</li>
+                <li data-i18n="trv.p6.l2">Print the manifest in landscape or export matching rows to Excel.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Visa &amp; document tracking</h3>
-              <p>Record passport expiry dates, document checklist progress and visa status for each pilgrim. Track references and submission, decision and expiry dates.</p>
+              <h3 data-i18n="trv.p7.h">Visa &amp; document tracking</h3>
+              <p data-i18n="trv.p7.p">Record passport expiry dates, document checklist progress and visa status for each pilgrim. Track references and submission, decision and expiry dates.</p>
               <ul class="highlight-list">
-                <li>Find missing documents, pending or rejected visas and expiry warnings.</li>
-                <li>Print the filtered report or export it to Excel.</li>
+                <li data-i18n="trv.p7.l1">Find missing documents, pending or rejected visas and expiry warnings.</li>
+                <li data-i18n="trv.p7.l2">Print the filtered report or export it to Excel.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Group itinerary &amp; pilgrim instructions</h3>
-              <p>Schedule flights, transfers, ziyarat, hotel activities and other events. Record local times, locations, meeting points, contacts and instructions.</p>
+              <h3 data-i18n="trv.p8.h">Group itinerary &amp; pilgrim instructions</h3>
+              <p data-i18n="trv.p8.p">Schedule flights, transfers, ziyarat, hotel activities and other events. Record local times, locations, meeting points, contacts and instructions.</p>
               <ul class="highlight-list">
-                <li>Link activities to hotel stays and review warnings when a reservation changes.</li>
-                <li>Print or save the group’s scheduled itinerary as PDF.</li>
+                <li data-i18n="trv.p8.l1">Link activities to hotel stays and review warnings when a reservation changes.</li>
+                <li data-i18n="trv.p8.l2">Print or save the group’s scheduled itinerary as PDF.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Group Readiness Dashboard</h3>
-              <p>Review registrations and available places, installment balances, visa and document status, room and seat gaps, and itinerary warnings from one group screen.</p>
+              <h3 data-i18n="trv.p9.h">Group Readiness Dashboard</h3>
+              <p data-i18n="trv.p9.p">Review registrations and available places, installment balances, visa and document status, room and seat gaps, and itinerary warnings from one group screen.</p>
               <ul class="highlight-list">
-                <li>Identify pilgrims without plans or with overdue amounts.</li>
-                <li>Open the relevant roster, allocations, visa or itinerary screen to follow up.</li>
+                <li data-i18n="trv.p9.l1">Identify pilgrims without plans or with overdue amounts.</li>
+                <li data-i18n="trv.p9.l2">Open the relevant roster, allocations, visa or itinerary screen to follow up.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Package &amp; group profitability</h3>
-              <p>Link posted sales, discounts, commissions and supplier costs to their Hajj or Umrah group. View net revenue, cost breakdown, net profit and margin by package or group.</p>
+              <h3 data-i18n="trv.p10.h">Package &amp; group profitability</h3>
+              <p data-i18n="trv.p10.p">Link posted sales, discounts, commissions and supplier costs to their Hajj or Umrah group. View net revenue, cost breakdown, net profit and margin by package or group.</p>
               <ul class="highlight-list">
-                <li>Track hotel, transport, visa, flight, commission and other cost categories.</li>
-                <li>Filter by posting dates, drill into the source journals and export the report to Excel or PDF.</li>
+                <li data-i18n="trv.p10.l1">Track hotel, transport, visa, flight, commission and other cost categories.</li>
+                <li data-i18n="trv.p10.l2">Filter by posting dates, drill into the source journals and export the report to Excel or PDF.</li>
               </ul>
             </article>
         </div>
@@ -228,73 +253,73 @@
 
       <section class="page-section" id="accounting" aria-labelledby="accounting-title">
         <div class="page-section-head">
-          <span class="section-kicker">Accounting &amp; Reports</span>
-          <h2 id="accounting-title">Trace money from source documents to the ledger</h2>
-          <p>Review collections, supplier costs, commissions and posted financial results for the selected branch.</p>
+          <span class="section-kicker" data-i18n="trv.a.k">Accounting &amp; Reports</span>
+          <h2 id="accounting-title" data-i18n="trv.a.h">Trace money from source documents to the ledger</h2>
+          <p data-i18n="trv.a.p">Review collections, supplier costs, commissions and posted financial results for the selected branch.</p>
         </div>
         <div class="features-grid">
             <article class="feature-card">
-              <h3>Chart of accounts &amp; accounting periods</h3>
-              <p>Maintain a hierarchy of group and posting accounts for assets, liabilities, equity, income and expenses. Open and close accounting periods for journal posting.</p>
+              <h3 data-i18n="trv.a1.h">Chart of accounts &amp; accounting periods</h3>
+              <p data-i18n="trv.a1.p">Maintain a hierarchy of group and posting accounts for assets, liabilities, equity, income and expenses. Open and close accounting periods for journal posting.</p>
               <ul class="highlight-list">
-                <li>Search accounts and add child accounts under active groups.</li>
-                <li>Posted journals remain available as a read-only accounting record.</li>
+                <li data-i18n="trv.a1.l1">Search accounts and add child accounts under active groups.</li>
+                <li data-i18n="trv.a1.l2">Posted journals remain available as a read-only accounting record.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Journal entries &amp; reversals</h3>
-              <p>Save drafts and post balanced debit and credit entries in an open period. Correct a posted transaction by posting a linked reversal.</p>
+              <h3 data-i18n="trv.a2.h">Journal entries &amp; reversals</h3>
+              <p data-i18n="trv.a2.p">Save drafts and post balanced debit and credit entries in an open period. Correct a posted transaction by posting a linked reversal.</p>
               <ul class="highlight-list">
-                <li>Post journals in the organization’s base currency.</li>
-                <li>Follow the original and reversal through their journal links.</li>
+                <li data-i18n="trv.a2.l1">Post journals in the organization’s base currency.</li>
+                <li data-i18n="trv.a2.l2">Follow the original and reversal through their journal links.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Cash &amp; bank vouchers</h3>
-              <p>Record a customer receipt, vendor payment, or transfer between internal accounts. Select the relevant posting accounts and customer or vendor, where applicable.</p>
+              <h3 data-i18n="trv.a3.h">Cash &amp; bank vouchers</h3>
+              <p data-i18n="trv.a3.p">Record a customer receipt, vendor payment, or transfer between internal accounts. Select the relevant posting accounts and customer or vendor, where applicable.</p>
               <ul class="highlight-list">
-                <li>Open the linked journal in the General Ledger.</li>
-                <li>Apply eligible receipts and payments to flight invoices, vendor bills or pilgrim payment plans as appropriate.</li>
+                <li data-i18n="trv.a3.l1">Open the linked journal in the General Ledger.</li>
+                <li data-i18n="trv.a3.l2">Apply eligible receipts and payments to flight invoices, vendor bills or pilgrim payment plans as appropriate.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Booking commissions &amp; settlement</h3>
-              <p>Set up fixed or percentage commission agreements for amounts payable or receivable. Approve and post accruals using dated rules and the appropriate accounts.</p>
+              <h3 data-i18n="trv.a4.h">Booking commissions &amp; settlement</h3>
+              <p data-i18n="trv.a4.p">Set up fixed or percentage commission agreements for amounts payable or receivable. Approve and post accruals using dated rules and the appropriate accounts.</p>
               <ul class="highlight-list">
-                <li>Handle partial settlements and review adjustments after refunds, reissues or reversals.</li>
-                <li>Track posted commission effects on booking profit and review the journal history.</li>
+                <li data-i18n="trv.a4.l1">Handle partial settlements and review adjustments after refunds, reissues or reversals.</li>
+                <li data-i18n="trv.a4.l2">Track posted commission effects on booking profit and review the journal history.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>General Ledger &amp; party ledgers</h3>
-              <p>Review posted activity by branch, account, currency and date range. The General Ledger shows opening, running and closing balances.</p>
+              <h3 data-i18n="trv.a5.h">General Ledger &amp; party ledgers</h3>
+              <p data-i18n="trv.a5.p">Review posted activity by branch, account, currency and date range. The General Ledger shows opening, running and closing balances.</p>
               <ul class="highlight-list">
-                <li>Open source documents and journals directly from ledger entries.</li>
-                <li>Customer and vendor ledgers bring together relevant invoices, bills, vouchers, refunds and reversals.</li>
+                <li data-i18n="trv.a5.l1">Open source documents and journals directly from ledger entries.</li>
+                <li data-i18n="trv.a5.l2">Customer and vendor ledgers bring together relevant invoices, bills, vouchers, refunds and reversals.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Trial Balance</h3>
-              <p>Review opening balances, period movements and closing debit and credit balances across posting accounts. Check report totals and differences for the selected branch, currency and dates.</p>
+              <h3 data-i18n="trv.a6.h">Trial Balance</h3>
+              <p data-i18n="trv.a6.p">Review opening balances, period movements and closing debit and credit balances across posting accounts. Check report totals and differences for the selected branch, currency and dates.</p>
               <ul class="highlight-list">
-                <li>Drill into an account’s General Ledger with the same filters.</li>
-                <li>Print in A4 landscape or export the report to Excel.</li>
+                <li data-i18n="trv.a6.l1">Drill into an account’s General Ledger with the same filters.</li>
+                <li data-i18n="trv.a6.l2">Print in A4 landscape or export the report to Excel.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Profit &amp; Loss</h3>
-              <p>Review income, cost of sales and operating expenses for a date range. See gross profit and net profit or loss with account-level movements.</p>
+              <h3 data-i18n="trv.a7.h">Profit &amp; Loss</h3>
+              <p data-i18n="trv.a7.p">Review income, cost of sales and operating expenses for a date range. See gross profit and net profit or loss with account-level movements.</p>
               <ul class="highlight-list">
-                <li>Posted refunds, adjustments and reversals flow into the relevant totals.</li>
-                <li>Drill into ledger activity, print the report or export to Excel.</li>
+                <li data-i18n="trv.a7.l1">Posted refunds, adjustments and reversals flow into the relevant totals.</li>
+                <li data-i18n="trv.a7.l2">Drill into ledger activity, print the report or export to Excel.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Balance Sheet</h3>
-              <p>Review assets, liabilities and equity as of a selected date. See accumulated unclosed profit or loss and the difference in the balance sheet equation.</p>
+              <h3 data-i18n="trv.a8.h">Balance Sheet</h3>
+              <p data-i18n="trv.a8.p">Review assets, liabilities and equity as of a selected date. See accumulated unclosed profit or loss and the difference in the balance sheet equation.</p>
               <ul class="highlight-list">
-                <li>Open account history or the linked earnings report.</li>
-                <li>Print an A4 report or export the displayed report to Excel.</li>
+                <li data-i18n="trv.a8.l1">Open account history or the linked earnings report.</li>
+                <li data-i18n="trv.a8.l2">Print an A4 report or export the displayed report to Excel.</li>
               </ul>
             </article>
         </div>
@@ -302,49 +327,49 @@
 
       <section class="page-section" id="workspace" aria-labelledby="workspace-title">
         <div class="page-section-head">
-          <span class="section-kicker">Branch Workspace</span>
-          <h2 id="workspace-title">Keep shared records and branch access organized</h2>
-          <p>Give each team access to its work while maintaining the directories and rules used across bookings and accounting.</p>
+          <span class="section-kicker" data-i18n="trv.w.k">Branch Workspace</span>
+          <h2 id="workspace-title" data-i18n="trv.w.h">Keep shared records and branch access organized</h2>
+          <p data-i18n="trv.w.p">Give each team access to its work while maintaining the directories and rules used across bookings and accounting.</p>
         </div>
         <div class="features-grid">
             <article class="feature-card">
-              <h3>Customers &amp; traveler profiles</h3>
-              <p>Maintain customer records and reusable profiles for the people they book for. Pick an existing traveler when creating flight itineraries or registering pilgrims.</p>
+              <h3 data-i18n="trv.w1.h">Customers &amp; traveler profiles</h3>
+              <p data-i18n="trv.w1.p">Maintain customer records and reusable profiles for the people they book for. Pick an existing traveler when creating flight itineraries or registering pilgrims.</p>
               <ul class="highlight-list">
-                <li>Search the customer directory in the selected branch.</li>
-                <li>Passport and CNIC numbers use encrypted storage.</li>
+                <li data-i18n="trv.w1.l1">Search the customer directory in the selected branch.</li>
+                <li data-i18n="trv.w1.l2">Passport and CNIC numbers use encrypted storage.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Vendors, airlines &amp; airports</h3>
-              <p>Maintain vendor records and an aviation catalog so booking staff can select existing suppliers, airlines and airports.</p>
+              <h3 data-i18n="trv.w2.h">Vendors, airlines &amp; airports</h3>
+              <p data-i18n="trv.w2.p">Maintain vendor records and an aviation catalog so booking staff can select existing suppliers, airlines and airports.</p>
               <ul class="highlight-list">
-                <li>Search and filter branch vendor records.</li>
-                <li>Use the shared airline and airport catalog according to branch permissions.</li>
+                <li data-i18n="trv.w2.l1">Search and filter branch vendor records.</li>
+                <li data-i18n="trv.w2.l2">Use the shared airline and airport catalog according to branch permissions.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Currencies, exchange rates &amp; business rules</h3>
-              <p>Manage currency codes and decimal settings, dated exchange rates, branch payment methods and effective-dated tax and commission rules.</p>
+              <h3 data-i18n="trv.w3.h">Currencies, exchange rates &amp; business rules</h3>
+              <p data-i18n="trv.w3.p">Manage currency codes and decimal settings, dated exchange rates, branch payment methods and effective-dated tax and commission rules.</p>
               <ul class="highlight-list">
-                <li>Look up the rule or rate that applies on a particular date.</li>
-                <li>Correct dated entries while retaining the original record.</li>
+                <li data-i18n="trv.w3.l1">Look up the rule or rate that applies on a particular date.</li>
+                <li data-i18n="trv.w3.l2">Correct dated entries while retaining the original record.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Organization, branches &amp; permissions</h3>
-              <p>Manage organization profiles, branches, users and role grants. Switch the current branch to work with its records, permissions and reports.</p>
+              <h3 data-i18n="trv.w4.h">Organization, branches &amp; permissions</h3>
+              <p data-i18n="trv.w4.p">Manage organization profiles, branches, users and role grants. Switch the current branch to work with its records, permissions and reports.</p>
               <ul class="highlight-list">
-                <li>Control access to sensitive functions by role and branch.</li>
-                <li>Review administrative activity in the audit log.</li>
+                <li data-i18n="trv.w4.l1">Control access to sensitive functions by role and branch.</li>
+                <li data-i18n="trv.w4.l2">Review administrative activity in the audit log.</li>
               </ul>
             </article>
             <article class="feature-card">
-              <h3>Account security &amp; bilingual access</h3>
-              <p>Sign in from a desktop or phone and work in English or Urdu, with right-to-left layout and color preferences. Install the web app from a supported browser.</p>
+              <h3 data-i18n="trv.w5.h">Account security &amp; bilingual access</h3>
+              <p data-i18n="trv.w5.p">Sign in from a desktop or phone and work in English or Urdu, with right-to-left layout and color preferences. Install the web app from a supported browser.</p>
               <ul class="highlight-list">
-                <li>Change your password, review login history or revoke a session.</li>
-                <li>Recover access with a one-time code issued by an authorized administrator.</li>
+                <li data-i18n="trv.w5.l1">Change your password, review login history or revoke a session.</li>
+                <li data-i18n="trv.w5.l2">Recover access with a one-time code issued by an authorized administrator.</li>
               </ul>
             </article>
         </div>
@@ -352,17 +377,23 @@
 
       <section class="page-section" id="contact">
         <div class="cta-banner">
-          <h2>Discuss your travel agency workflow</h2>
-          <p>Tell us how your team handles ticketing, pilgrimage groups and accounts.</p>
+          <h2 data-i18n="trv.cta.h">Discuss your travel agency workflow</h2>
+          <p data-i18n="trv.cta.p">Tell us how your team handles ticketing, pilgrimage groups and accounts.</p>
           <div class="cta-actions">
-            <a href="../index.html#contact" class="btn btn-primary">Contact Al-Irtiqa Developers</a>
+            <a href="../index.html#contact" class="btn btn-primary" data-i18n="trv.cta.btn">Contact Al-Irtiqa Developers</a>
           </div>
         </div>
       </section>
     </div>
   </main>
-  <footer><p>&copy; <span id="year"></span> Al-Irtiqa Developers &bull; <a href="../index.html#products" style="color: var(--accent); text-decoration: underline;">Back to Products</a></p></footer>
+  <footer><p data-i18n-html="footer.product">&copy; <span id="year"></span> Al-Irtiqa Developers &bull; <a href="../index.html#products" style="color: var(--accent); text-decoration: underline;">Back to Products</a></p></footer>
   <script src="../js/motion.js"></script>
+  <script src="../js/i18n/common.js"></script>
+  <script src="../js/i18n/travel-agency.js"></script>
+  <script src="../js/site-controls.js"></script>
   <script src="../js/main.js"></script>
+  <a href="https://wa.me/923488061647?text=Hi%20Al-Irtiqa%20Developers%2C%20I%20would%20like%20to%20inquire%20about%20your%20software." target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat on WhatsApp" title="Chat on WhatsApp" data-i18n-aria="wa.floatAria" data-i18n-title="wa.floatTitle">
+    <img src="../images/whatsapp.png" alt="" loading="lazy" decoding="async">
+  </a>
 </body>
 </html>

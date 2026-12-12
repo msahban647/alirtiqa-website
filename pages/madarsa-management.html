@@ -5,11 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Madarsa Management System | Al-Irtiqa Developers</title>
   <meta name="description" content="Explore the Al-Irtiqa Madarsa Management System for organizing student records, classes, attendance, fee tracking, examinations and everyday administration." />
+  <!-- Canonical & Open Graph / Twitter Meta Tags -->
+  <link rel="canonical" href="https://alirtiqa.pk/pages/madarsa-management.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Al-Irtiqa Developers" />
+  <meta property="og:title" content="Madarsa Management System | Al-Irtiqa Developers" />
+  <meta property="og:description" content="Explore the Al-Irtiqa Madarsa Management System for organizing student records, classes, attendance, fee tracking, examinations and everyday administration." />
+  <meta property="og:url" content="https://alirtiqa.pk/pages/madarsa-management.html" />
+  <meta property="og:image" content="https://alirtiqa.pk/images/logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Madarsa Management System | Al-Irtiqa Developers" />
+  <meta name="twitter:description" content="Explore the Al-Irtiqa Madarsa Management System for organizing student records, classes, attendance, fee tracking, examinations and everyday administration." />
+  <meta name="twitter:image" content="https://alirtiqa.pk/images/logo.png" />
   <link rel="icon" type="image/png" href="../images/logo.png" />
   <link rel="apple-touch-icon" href="../images/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var t = localStorage.getItem('alirtiqa_theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+      var l = localStorage.getItem('alirtiqa_lang') || 'en';
+      document.documentElement.lang = l;
+      document.documentElement.dir = l === 'ur' ? 'rtl' : 'ltr';
+    })();
+  </script>
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/trading.css">
   <link rel="stylesheet" href="../css/madarsa.css">
@@ -17,119 +38,129 @@
 <body class="madarsa-page">
   <header id="site-header">
     <div class="header-inner">
-      <a href="../index.html#home" class="brand" title="Al-Irtiqa Developers Home">
+      <a href="../index.html#home" class="brand" title="Al-Irtiqa Developers Home" data-i18n-title="brand.title">
         <img src="../images/logo.png" alt="Al-Irtiqa Developers" class="brand-mark">
-        <span class="brand-text">Al-Irtiqa<em>Developers</em></span>
+        <span class="brand-text" data-i18n-html="brand.html">Al-Irtiqa<em>Developers</em></span>
       </a>
       <nav id="site-nav" aria-label="Primary navigation">
-        <a href="../index.html#home">Home</a>
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#products" class="active">Products</a>
-        <a href="../index.html#contact">Contact</a>
+        <a href="../index.html#home" data-i18n="nav.home">Home</a>
+        <a href="../index.html#about" data-i18n="nav.about">About</a>
+        <a href="../index.html#products" class="active" data-i18n="nav.products">Products</a>
+        <a href="../index.html#contact" data-i18n="nav.contact">Contact</a>
       </nav>
-      <button id="nav-toggle" aria-label="Toggle menu" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+            <div class="header-controls">
+        <button id="theme-toggle" class="header-control-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"></button>
+        <button id="lang-toggle" class="header-control-btn" type="button" aria-label="Switch language to Urdu" title="اردو میں دیکھیں">اردو</button>
+        <button id="nav-toggle" aria-label="Toggle menu" data-i18n-aria="nav.toggle" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
     </div>
   </header>
 
   <main class="product-page">
     <div class="product-container">
       <nav class="breadcrumb-nav" aria-label="Breadcrumb">
-        <a href="../index.html">Home</a><span class="sep">/</span><a href="../index.html#products">Products</a><span class="sep">/</span><span class="current">Madarsa Management System</span>
+        <a href="../index.html" data-i18n="breadcrumb.home">Home</a><span class="sep">/</span><a href="../index.html#products" data-i18n="breadcrumb.products">Products</a><span class="sep">/</span><span class="current" data-i18n="mds.current">Madarsa Management System</span>
       </nav>
 
       <section class="product-hero" id="overview">
         <div class="hero-left">
-          <div class="hero-badge"><span class="pulse-dot"></span><span>EDUCATION • MADARSA ADMINISTRATION</span></div>
-          <h1>Madarsa Management System</h1>
-          <p class="hero-desc">Bring everyday madarsa administration into one organized system. Keep student and class records together, follow attendance and fee activity, and organize examinations and academic progress with less reliance on scattered registers.</p>
+          <div class="hero-badge"><span class="pulse-dot"></span><span data-i18n="mds.badge">EDUCATION • MADARSA ADMINISTRATION</span></div>
+          <h1 data-i18n="mds.h1">Madarsa Management System</h1>
+          <p class="hero-desc" data-i18n="mds.desc">Bring everyday madarsa administration into one organized system. Keep student and class records together, follow attendance and fee activity, and organize examinations and academic progress with less reliance on scattered registers.</p>
           <div class="hero-buttons">
-            <a href="https://wa.me/923488061647?text=Hi%2C%20I%20am%20interested%20in%20a%20demo%20of%20the%20Madarsa%20Management%20System." target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-icon"><img src="../images/whatsapp.png" alt=""><span>Request a Demo</span></a>
-            <a href="#features" class="btn btn-ghost">Explore the system &darr;</a>
+            <a href="https://wa.me/923488061647?text=Hi%2C%20I%20am%20interested%20in%20a%20demo%20of%20the%20Madarsa%20Management%20System." target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-icon"><img src="../images/whatsapp.png" alt=""><span data-i18n="cta.requestDemo">Request a Demo</span></a>
+            <a href="#features" class="btn btn-ghost" data-i18n-html="mds.btnExplore">Explore the system &darr;</a>
           </div>
           <div class="hero-stats-row">
-            <div class="hero-stat-card"><span class="val">Students</span><span class="lbl">Central records</span></div>
-            <div class="hero-stat-card"><span class="val">Classes</span><span class="lbl">Academic organization</span></div>
-            <div class="hero-stat-card"><span class="val">Daily</span><span class="lbl">Attendance follow-up</span></div>
-            <div class="hero-stat-card"><span class="val">Reports</span><span class="lbl">Clearer oversight</span></div>
+            <div class="hero-stat-card"><span class="val" data-i18n="mds.s1.val">Students</span><span class="lbl" data-i18n="mds.s1.lbl">Central records</span></div>
+            <div class="hero-stat-card"><span class="val" data-i18n="mds.s2.val">Classes</span><span class="lbl" data-i18n="mds.s2.lbl">Academic organization</span></div>
+            <div class="hero-stat-card"><span class="val" data-i18n="mds.s3.val">Daily</span><span class="lbl" data-i18n="mds.s3.lbl">Attendance follow-up</span></div>
+            <div class="hero-stat-card"><span class="val" data-i18n="mds.s4.val">Reports</span><span class="lbl" data-i18n="mds.s4.lbl">Clearer oversight</span></div>
           </div>
         </div>
         <div class="hero-right">
           <div class="hero-visual-card">
             <div class="card-header-bar">
-              <div class="product-icon-brand"><img src="../images/madarsa.png" alt=""><div><div class="title">Madarsa Management</div><div class="subtitle">STUDENTS • CLASSES • ADMINISTRATION</div></div></div>
-              <span class="status-pill">Organized workflow</span>
+              <div class="product-icon-brand"><img src="../images/madarsa.png" alt=""><div><div class="title" data-i18n="mds.cardTitle">Madarsa Management</div><div class="subtitle" data-i18n="mds.cardSub">STUDENTS • CLASSES • ADMINISTRATION</div></div></div>
+              <span class="status-pill" data-i18n="mds.pill">Organized workflow</span>
             </div>
             <div class="hero-flow-list">
-              <div class="flow-step"><div class="flow-step-icon">01</div><div class="flow-step-text"><strong>Student Records</strong><span>Keep student details and enrollment information together.</span></div></div>
-              <div class="flow-step"><div class="flow-step-icon">02</div><div class="flow-step-text"><strong>Classes &amp; Academic Programs</strong><span>Organize classes, batches, and study programs.</span></div></div>
-              <div class="flow-step"><div class="flow-step-icon">03</div><div class="flow-step-text"><strong>Attendance &amp; Daily Activity</strong><span>Record attendance and review day-to-day participation.</span></div></div>
-              <div class="flow-step"><div class="flow-step-icon">04</div><div class="flow-step-text"><strong>Fees &amp; Examination Records</strong><span>Follow fee activity and keep assessment records accessible.</span></div></div>
-              <div class="flow-step"><div class="flow-step-icon">05</div><div class="flow-step-text"><strong>Reports for Administration</strong><span>Find the information needed to manage routine operations.</span></div></div>
+              <div class="flow-step"><div class="flow-step-icon">01</div><div class="flow-step-text"><strong data-i18n="mds.f1.t">Student Records</strong><span data-i18n="mds.f1.d">Keep student details and enrollment information together.</span></div></div>
+              <div class="flow-step"><div class="flow-step-icon">02</div><div class="flow-step-text"><strong data-i18n="mds.f2.t">Classes &amp; Academic Programs</strong><span data-i18n="mds.f2.d">Organize classes, batches, and study programs.</span></div></div>
+              <div class="flow-step"><div class="flow-step-icon">03</div><div class="flow-step-text"><strong data-i18n="mds.f3.t">Attendance &amp; Daily Activity</strong><span data-i18n="mds.f3.d">Record attendance and review day-to-day participation.</span></div></div>
+              <div class="flow-step"><div class="flow-step-icon">04</div><div class="flow-step-text"><strong data-i18n="mds.f4.t">Fees &amp; Examination Records</strong><span data-i18n="mds.f4.d">Follow fee activity and keep assessment records accessible.</span></div></div>
+              <div class="flow-step"><div class="flow-step-icon">05</div><div class="flow-step-text"><strong data-i18n="mds.f5.t">Reports for Administration</strong><span data-i18n="mds.f5.d">Find the information needed to manage routine operations.</span></div></div>
             </div>
           </div>
         </div>
       </section>
 
       <section class="page-section" id="benefits">
-        <div class="page-section-head"><span class="section-kicker">Made for Madarsa Workflows</span><h2>Keep the important details in one place</h2><p>Bring routine academic and administrative work into a consistent process that staff can follow.</p></div>
+        <div class="page-section-head"><span class="section-kicker" data-i18n="mds.sec1.k">Made for Madarsa Workflows</span><h2 data-i18n="mds.sec1.h">Keep the important details in one place</h2><p data-i18n="mds.sec1.p">Bring routine academic and administrative work into a consistent process that staff can follow.</p></div>
         <div class="spotlight-grid">
-          <article class="spotlight-card"><div class="spotlight-icon">学</div><h3>Student &amp; Class Organization</h3><p>Maintain student information and organize learners by class, batch, or study program.</p></article>
-          <article class="spotlight-card"><div class="spotlight-icon">✓</div><h3>Attendance &amp; Follow-up</h3><p>Keep attendance records easy to review and support timely follow-up with students.</p></article>
-          <article class="spotlight-card"><div class="spotlight-icon">▤</div><h3>Academic &amp; Fee Records</h3><p>Keep examination progress and fee activity accessible alongside everyday administration.</p></article>
+          <article class="spotlight-card"><div class="spotlight-icon">学</div><h3 data-i18n="mds.sp1.h">Student &amp; Class Organization</h3><p data-i18n="mds.sp1.p">Maintain student information and organize learners by class, batch, or study program.</p></article>
+          <article class="spotlight-card"><div class="spotlight-icon">✓</div><h3 data-i18n="mds.sp2.h">Attendance &amp; Follow-up</h3><p data-i18n="mds.sp2.p">Keep attendance records easy to review and support timely follow-up with students.</p></article>
+          <article class="spotlight-card"><div class="spotlight-icon">▤</div><h3 data-i18n="mds.sp3.h">Academic &amp; Fee Records</h3><p data-i18n="mds.sp3.p">Keep examination progress and fee activity accessible alongside everyday administration.</p></article>
         </div>
       </section>
 
       <section class="page-section" id="features">
-        <div class="page-section-head"><span class="section-kicker">System Capabilities</span><h2>Tools for the day-to-day running of a madarsa</h2><p>Search the core areas below to see how the system can support your administration.</p></div>
+        <div class="page-section-head"><span class="section-kicker" data-i18n="mds.sec2.k">System Capabilities</span><h2 data-i18n="mds.sec2.h">Tools for the day-to-day running of a madarsa</h2><p data-i18n="mds.sec2.p">Search the core areas below to see how the system can support your administration.</p></div>
         <div class="feature-toolbar">
           <div class="toolbar-top">
-            <div class="search-box"><svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg><input type="search" id="feature-search" placeholder="Search students, attendance, fees..." aria-label="Search system capabilities"></div>
-            <div class="feature-counter">Showing <strong id="visible-count">17</strong> of 17 functions</div>
+            <div class="search-box"><svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg><input type="search" id="feature-search" placeholder="Search students, attendance, fees..." aria-label="Search system capabilities" data-i18n-placeholder="mds.searchPlaceholder" data-i18n-aria="mds.searchAria"></div>
+            <div class="feature-counter" data-i18n-html="mds.counter">Showing <strong id="visible-count">17</strong> of 17 functions</div>
           </div>
           <div class="category-tabs" role="tablist" aria-label="Filter capability areas">
-            <button class="cat-btn active" data-cat="all" type="button">All Functions</button><button class="cat-btn" data-cat="students" type="button">Students</button><button class="cat-btn" data-cat="academics" type="button">Academics</button><button class="cat-btn" data-cat="administration" type="button">Administration</button><button class="cat-btn" data-cat="finance" type="button">Fees &amp; Expenses</button>
+            <button class="cat-btn active" data-cat="all" type="button" data-i18n="mds.tabAll">All Functions</button><button class="cat-btn" data-cat="students" type="button" data-i18n="mds.tabStudents">Students</button><button class="cat-btn" data-cat="academics" type="button" data-i18n="mds.tabAcademics">Academics</button><button class="cat-btn" data-cat="administration" type="button" data-i18n="mds.tabAdmin">Administration</button><button class="cat-btn" data-cat="finance" type="button" data-i18n="mds.tabFinance">Fees &amp; Expenses</button>
           </div>
         </div>
         <div class="features-grid" id="features-container">
-          <article class="feature-card" data-cat="academics" data-keywords="grades levels subgrades custom classes darajat"><div class="feature-card-header"><span class="feature-number-badge">Academics</span><span class="feature-tag-badge">Flexible setup</span></div><h3>Custom Grades &amp; Subgrades</h3><p>Create grades and subgrades to match the madarsa's own academic structure.</p><ul class="highlight-list"><li>Configure levels to suit your program</li><li>Organize classes in a clear hierarchy</li></ul></article>
-          <article class="feature-card" data-cat="students" data-keywords="student notes remarks observations yearly annual record"><div class="feature-card-header"><span class="feature-number-badge">Students</span><span class="feature-tag-badge">Student records</span></div><h3>Student Notes Throughout the Year</h3><p>Keep relevant notes about students during the academic year for ongoing reference.</p><ul class="highlight-list"><li>Maintain student-related notes</li><li>Review information over the year</li></ul></article>
-          <article class="feature-card" data-cat="academics" data-keywords="teacher data details subject lesson assignment books class"><div class="feature-card-header"><span class="feature-number-badge">Academics</span><span class="feature-tag-badge">Teachers &amp; lessons</span></div><h3>Teacher Details &amp; Lesson Allocation</h3><p>Maintain teacher information and organize lesson assignments for classes.</p><ul class="highlight-list"><li>Teacher details</li><li>Class and lesson allocation</li></ul></article>
-          <article class="feature-card" data-cat="students" data-keywords="admission application review check enrollment form"><div class="feature-card-header"><span class="feature-number-badge">Students</span><span class="feature-tag-badge">Admissions</span></div><h3>Admission Application Review</h3><p>Review admission applications and keep the intake process organized.</p><ul class="highlight-list"><li>Check submitted applications</li><li>Keep admission information accessible</li></ul></article>
-          <article class="feature-card" data-cat="students" data-keywords="character conduct ethics behavior moral report student"><div class="feature-card-header"><span class="feature-number-badge">Students</span><span class="feature-tag-badge">Student progress</span></div><h3>Student Conduct Reports</h3><p>Record and review student character and conduct as part of their overall progress.</p><ul class="highlight-list"><li>Maintain conduct information</li><li>Include non-academic progress records</li></ul></article>
-          <article class="feature-card" data-cat="academics" data-keywords="result results generate print examination marks sheet"><div class="feature-card-header"><span class="feature-number-badge">Academics</span><span class="feature-tag-badge">Examinations</span></div><h3>Generate &amp; Print Results</h3><p>Prepare examination results and print them for students and administration.</p><ul class="highlight-list"><li>Compile student results</li><li>Print result records</li></ul></article>
-          <article class="feature-card" data-cat="students" data-keywords="academic educational student history record"><div class="feature-card-header"><span class="feature-number-badge">Students</span><span class="feature-tag-badge">Records</span></div><h3>Student Academic Records</h3><p>Keep each student's academic record available for reference and progress review.</p><ul class="highlight-list"><li>Maintain academic history</li><li>Review student progress over time</li></ul></article>
-          <article class="feature-card" data-cat="academics" data-keywords="exams examination schedule timetable academic sessions"><div class="feature-card-header"><span class="feature-number-badge">Academics</span><span class="feature-tag-badge">Assessment</span></div><h3>Examination Management</h3><p>Organize examination information as part of the academic administration workflow.</p><ul class="highlight-list"><li>Keep examination records organized</li><li>Connect assessment to student records</li></ul></article>
-          <article class="feature-card" data-cat="students" data-keywords="annual admission form yearly intake new student"><div class="feature-card-header"><span class="feature-number-badge">Students</span><span class="feature-tag-badge">Admissions</span></div><h3>Annual Admission Forms</h3><p>Prepare and manage the admission forms used for the annual intake.</p><ul class="highlight-list"><li>Support annual enrollment</li><li>Keep intake forms together</li></ul></article>
-          <article class="feature-card" data-cat="students" data-keywords="issue admission forms registration paperwork"><div class="feature-card-header"><span class="feature-number-badge">Students</span><span class="feature-tag-badge">Admissions</span></div><h3>Admission Form Issuance</h3><p>Issue admission forms and support a consistent application process.</p><ul class="highlight-list"><li>Manage form issuance</li><li>Keep admission workflow organized</li></ul></article>
-          <article class="feature-card" data-cat="academics" data-keywords="kashf darajat grade sheet transcript marksheet academic report"><div class="feature-card-header"><span class="feature-number-badge">Academics</span><span class="feature-tag-badge">Results</span></div><h3>Grade Sheets</h3><p>Prepare student grade sheets (Kashf al-Darajat) for reviewing academic results.</p><ul class="highlight-list"><li>Present grades clearly</li><li>Support result documentation</li></ul></article>
-          <article class="feature-card" data-cat="administration" data-keywords="monthly attendance report individual class students hazri"><div class="feature-card-header"><span class="feature-number-badge">Administration</span><span class="feature-tag-badge">Attendance</span></div><h3>Monthly Attendance Reports</h3><p>Review monthly attendance for an individual student or an entire class.</p><ul class="highlight-list"><li>Individual student report</li><li>Full class attendance report</li></ul></article>
-          <article class="feature-card" data-cat="academics" data-keywords="class books textbooks teacher details course materials"><div class="feature-card-header"><span class="feature-number-badge">Academics</span><span class="feature-tag-badge">Classes</span></div><h3>Class Books &amp; Teacher Details</h3><p>Keep class book information and associated teacher details organized together.</p><ul class="highlight-list"><li>Reference books by class</li><li>View teacher details</li></ul></article>
-          <article class="feature-card" data-cat="finance" data-keywords="expense expenses management costs spending"><div class="feature-card-header"><span class="feature-number-badge">Finance</span><span class="feature-tag-badge">More functions</span></div><h3>Expense Management</h3><p>Record and manage madarsa expenses in an organized place.</p><ul class="highlight-list"><li>Track expense entries</li><li>Review spending records</li></ul></article>
-          <article class="feature-card" data-cat="finance" data-keywords="fees fee management student dues payment collection"><div class="feature-card-header"><span class="feature-number-badge">Finance</span><span class="feature-tag-badge">More functions</span></div><h3>Fees Management</h3><p>Manage student fee information and keep payment records available for follow-up.</p><ul class="highlight-list"><li>Organize fee records</li><li>Review payments and dues</li></ul></article>
-          <article class="feature-card" data-cat="finance" data-keywords="expense billing bills invoice vouchers expenditure"><div class="feature-card-header"><span class="feature-number-badge">Finance</span><span class="feature-tag-badge">More functions</span></div><h3>Expense Billing</h3><p>Prepare and maintain bills for madarsa expenses.</p><ul class="highlight-list"><li>Document expense bills</li><li>Keep billing records accessible</li></ul></article>
-          <article class="feature-card" data-cat="administration" data-keywords="reports all types reporting summary records"><div class="feature-card-header"><span class="feature-number-badge">Administration</span><span class="feature-tag-badge">Reporting</span></div><h3>Reports</h3><p>Generate reports to review the information maintained across the system.</p><ul class="highlight-list"><li>Review academic and administrative records</li><li>Support day-to-day oversight</li></ul></article>
+          <article class="feature-card" data-cat="academics" data-keywords="grades levels subgrades custom classes darajat"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c1.b">Academics</span><span class="feature-tag-badge" data-i18n="mds.c1.t">Flexible setup</span></div><h3 data-i18n="mds.c1.h">Custom Grades &amp; Subgrades</h3><p data-i18n="mds.c1.p">Create grades and subgrades to match the madarsa's own academic structure.</p><ul class="highlight-list"><li data-i18n="mds.c1.l1">Configure levels to suit your program</li><li data-i18n="mds.c1.l2">Organize classes in a clear hierarchy</li></ul></article>
+          <article class="feature-card" data-cat="students" data-keywords="student notes remarks observations yearly annual record"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c2.b">Students</span><span class="feature-tag-badge" data-i18n="mds.c2.t">Student records</span></div><h3 data-i18n="mds.c2.h">Student Notes Throughout the Year</h3><p data-i18n="mds.c2.p">Keep relevant notes about students during the academic year for ongoing reference.</p><ul class="highlight-list"><li data-i18n="mds.c2.l1">Maintain student-related notes</li><li data-i18n="mds.c2.l2">Review information over the year</li></ul></article>
+          <article class="feature-card" data-cat="academics" data-keywords="teacher data details subject lesson assignment books class"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c3.b">Academics</span><span class="feature-tag-badge" data-i18n="mds.c3.t">Teachers &amp; lessons</span></div><h3 data-i18n="mds.c3.h">Teacher Details &amp; Lesson Allocation</h3><p data-i18n="mds.c3.p">Maintain teacher information and organize lesson assignments for classes.</p><ul class="highlight-list"><li data-i18n="mds.c3.l1">Teacher details</li><li data-i18n="mds.c3.l2">Class and lesson allocation</li></ul></article>
+          <article class="feature-card" data-cat="students" data-keywords="admission application review check enrollment form"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c4.b">Students</span><span class="feature-tag-badge" data-i18n="mds.c4.t">Admissions</span></div><h3 data-i18n="mds.c4.h">Admission Application Review</h3><p data-i18n="mds.c4.p">Review admission applications and keep the intake process organized.</p><ul class="highlight-list"><li data-i18n="mds.c4.l1">Check submitted applications</li><li data-i18n="mds.c4.l2">Keep admission information accessible</li></ul></article>
+          <article class="feature-card" data-cat="students" data-keywords="character conduct ethics behavior moral report student"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c5.b">Students</span><span class="feature-tag-badge" data-i18n="mds.c5.t">Student progress</span></div><h3 data-i18n="mds.c5.h">Student Conduct Reports</h3><p data-i18n="mds.c5.p">Record and review student character and conduct as part of their overall progress.</p><ul class="highlight-list"><li data-i18n="mds.c5.l1">Maintain conduct information</li><li data-i18n="mds.c5.l2">Include non-academic progress records</li></ul></article>
+          <article class="feature-card" data-cat="academics" data-keywords="result results generate print examination marks sheet"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c6.b">Academics</span><span class="feature-tag-badge" data-i18n="mds.c6.t">Examinations</span></div><h3 data-i18n="mds.c6.h">Generate &amp; Print Results</h3><p data-i18n="mds.c6.p">Prepare examination results and print them for students and administration.</p><ul class="highlight-list"><li data-i18n="mds.c6.l1">Compile student results</li><li data-i18n="mds.c6.l2">Print result records</li></ul></article>
+          <article class="feature-card" data-cat="students" data-keywords="academic educational student history record"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c7.b">Students</span><span class="feature-tag-badge" data-i18n="mds.c7.t">Records</span></div><h3 data-i18n="mds.c7.h">Student Academic Records</h3><p data-i18n="mds.c7.p">Keep each student's academic record available for reference and progress review.</p><ul class="highlight-list"><li data-i18n="mds.c7.l1">Maintain academic history</li><li data-i18n="mds.c7.l2">Review student progress over time</li></ul></article>
+          <article class="feature-card" data-cat="academics" data-keywords="exams examination schedule timetable academic sessions"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c8.b">Academics</span><span class="feature-tag-badge" data-i18n="mds.c8.t">Assessment</span></div><h3 data-i18n="mds.c8.h">Examination Management</h3><p data-i18n="mds.c8.p">Organize examination information as part of the academic administration workflow.</p><ul class="highlight-list"><li data-i18n="mds.c8.l1">Keep examination records organized</li><li data-i18n="mds.c8.l2">Connect assessment to student records</li></ul></article>
+          <article class="feature-card" data-cat="students" data-keywords="annual admission form yearly intake new student"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c9.b">Students</span><span class="feature-tag-badge" data-i18n="mds.c9.t">Admissions</span></div><h3 data-i18n="mds.c9.h">Annual Admission Forms</h3><p data-i18n="mds.c9.p">Prepare and manage the admission forms used for the annual intake.</p><ul class="highlight-list"><li data-i18n="mds.c9.l1">Support annual enrollment</li><li data-i18n="mds.c9.l2">Keep intake forms together</li></ul></article>
+          <article class="feature-card" data-cat="students" data-keywords="issue admission forms registration paperwork"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c10.b">Students</span><span class="feature-tag-badge" data-i18n="mds.c10.t">Admissions</span></div><h3 data-i18n="mds.c10.h">Admission Form Issuance</h3><p data-i18n="mds.c10.p">Issue admission forms and support a consistent application process.</p><ul class="highlight-list"><li data-i18n="mds.c10.l1">Manage form issuance</li><li data-i18n="mds.c10.l2">Keep admission workflow organized</li></ul></article>
+          <article class="feature-card" data-cat="academics" data-keywords="kashf darajat grade sheet transcript marksheet academic report"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c11.b">Academics</span><span class="feature-tag-badge" data-i18n="mds.c11.t">Results</span></div><h3 data-i18n="mds.c11.h">Grade Sheets</h3><p data-i18n="mds.c11.p">Prepare student grade sheets (Kashf al-Darajat) for reviewing academic results.</p><ul class="highlight-list"><li data-i18n="mds.c11.l1">Present grades clearly</li><li data-i18n="mds.c11.l2">Support result documentation</li></ul></article>
+          <article class="feature-card" data-cat="administration" data-keywords="monthly attendance report individual class students hazri"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c12.b">Administration</span><span class="feature-tag-badge" data-i18n="mds.c12.t">Attendance</span></div><h3 data-i18n="mds.c12.h">Monthly Attendance Reports</h3><p data-i18n="mds.c12.p">Review monthly attendance for an individual student or an entire class.</p><ul class="highlight-list"><li data-i18n="mds.c12.l1">Individual student report</li><li data-i18n="mds.c12.l2">Full class attendance report</li></ul></article>
+          <article class="feature-card" data-cat="academics" data-keywords="class books textbooks teacher details course materials"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c13.b">Academics</span><span class="feature-tag-badge" data-i18n="mds.c13.t">Classes</span></div><h3 data-i18n="mds.c13.h">Class Books &amp; Teacher Details</h3><p data-i18n="mds.c13.p">Keep class book information and associated teacher details organized together.</p><ul class="highlight-list"><li data-i18n="mds.c13.l1">Reference books by class</li><li data-i18n="mds.c13.l2">View teacher details</li></ul></article>
+          <article class="feature-card" data-cat="finance" data-keywords="expense expenses management costs spending"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c14.b">Finance</span><span class="feature-tag-badge" data-i18n="mds.c14.t">More functions</span></div><h3 data-i18n="mds.c14.h">Expense Management</h3><p data-i18n="mds.c14.p">Record and manage madarsa expenses in an organized place.</p><ul class="highlight-list"><li data-i18n="mds.c14.l1">Track expense entries</li><li data-i18n="mds.c14.l2">Review spending records</li></ul></article>
+          <article class="feature-card" data-cat="finance" data-keywords="fees fee management student dues payment collection"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c15.b">Finance</span><span class="feature-tag-badge" data-i18n="mds.c15.t">More functions</span></div><h3 data-i18n="mds.c15.h">Fees Management</h3><p data-i18n="mds.c15.p">Manage student fee information and keep payment records available for follow-up.</p><ul class="highlight-list"><li data-i18n="mds.c15.l1">Organize fee records</li><li data-i18n="mds.c15.l2">Review payments and dues</li></ul></article>
+          <article class="feature-card" data-cat="finance" data-keywords="expense billing bills invoice vouchers expenditure"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c16.b">Finance</span><span class="feature-tag-badge" data-i18n="mds.c16.t">More functions</span></div><h3 data-i18n="mds.c16.h">Expense Billing</h3><p data-i18n="mds.c16.p">Prepare and maintain bills for madarsa expenses.</p><ul class="highlight-list"><li data-i18n="mds.c16.l1">Document expense bills</li><li data-i18n="mds.c16.l2">Keep billing records accessible</li></ul></article>
+          <article class="feature-card" data-cat="administration" data-keywords="reports all types reporting summary records"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="mds.c17.b">Administration</span><span class="feature-tag-badge" data-i18n="mds.c17.t">Reporting</span></div><h3 data-i18n="mds.c17.h">Reports</h3><p data-i18n="mds.c17.p">Generate reports to review the information maintained across the system.</p><ul class="highlight-list"><li data-i18n="mds.c17.l1">Review academic and administrative records</li><li data-i18n="mds.c17.l2">Support day-to-day oversight</li></ul></article>
         </div>
       </section>
 
       <section class="page-section" id="questions">
-        <div class="page-section-head"><span class="section-kicker">Common Questions</span><h2>About the system</h2></div>
+        <div class="page-section-head"><span class="section-kicker" data-i18n="mds.faq.k">Common Questions</span><h2 data-i18n="mds.faq.h">About the system</h2></div>
         <div class="faq-list">
-          <article class="faq-item"><button class="faq-question" type="button" aria-expanded="false">What can the Madarsa Management System help organize?<span aria-hidden="true">+</span></button><div class="faq-answer"><p>It is designed to bring student records, class and batch organization, attendance, fee activity, examinations, and administration into a more consistent workflow.</p></div></article>
-          <article class="faq-item"><button class="faq-question" type="button" aria-expanded="false">Can it be tailored to our madarsa's process?<span aria-hidden="true">+</span></button><div class="faq-answer"><p>Contact Al-Irtiqa Developers to discuss your madarsa's specific academic and administrative requirements and arrange a walkthrough.</p></div></article>
-          <article class="faq-item"><button class="faq-question" type="button" aria-expanded="false">How can we request a demo?<span aria-hidden="true">+</span></button><div class="faq-answer"><p>Use the WhatsApp or email links below to get in touch with the team and discuss a demonstration.</p></div></article>
+          <article class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span data-i18n="mds.faq1.q">What can the Madarsa Management System help organize?</span><span aria-hidden="true">+</span></button><div class="faq-answer"><p data-i18n="mds.faq1.a">It is designed to bring student records, class and batch organization, attendance, fee activity, examinations, and administration into a more consistent workflow.</p></div></article>
+          <article class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span data-i18n="mds.faq2.q">Can it be tailored to our madarsa's process?</span><span aria-hidden="true">+</span></button><div class="faq-answer"><p data-i18n="mds.faq2.a">Contact Al-Irtiqa Developers to discuss your madarsa's specific academic and administrative requirements and arrange a walkthrough.</p></div></article>
+          <article class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span data-i18n="mds.faq3.q">How can we request a demo?</span><span aria-hidden="true">+</span></button><div class="faq-answer"><p data-i18n="mds.faq3.a">Use the WhatsApp or email links below to get in touch with the team and discuss a demonstration.</p></div></article>
         </div>
       </section>
 
       <section class="page-section" id="demo">
-        <div class="cta-banner"><h2>See how it can work for your madarsa</h2><p>Talk to Al-Irtiqa Developers about your current process and request a walkthrough of the Madarsa Management System.</p><div class="cta-actions">
-          <a href="https://wa.me/923488061647?text=Hi%20Al-Irtiqa%20Developers%2C%20I%20want%20to%20discuss%20a%20demo%20of%20your%20Madarsa%20Management%20System." target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-icon"><img src="../images/whatsapp.png" alt="" loading="lazy" decoding="async"><span>Chat on WhatsApp: +92 348 8061647</span></a>
-          <a href="mailto:alirtiqadevelopers@gmail.com?subject=Madarsa%20Management%20System%20Inquiry" class="btn btn-ghost btn-icon email-link" title="Send email inquiry"><img src="../images/mail.png" alt="" loading="lazy" decoding="async"><span>Send Email Inquiry</span></a>
+        <div class="cta-banner"><h2 data-i18n="mds.cta.h">See how it can work for your madarsa</h2><p data-i18n="mds.cta.p">Talk to Al-Irtiqa Developers about your current process and request a walkthrough of the Madarsa Management System.</p><div class="cta-actions">
+          <a href="https://wa.me/923488061647?text=Hi%20Al-Irtiqa%20Developers%2C%20I%20want%20to%20discuss%20a%20demo%20of%20your%20Madarsa%20Management%20System." target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-icon"><img src="../images/whatsapp.png" alt="" loading="lazy" decoding="async"><span data-i18n="cta.whatsapp">Chat on WhatsApp: +92 348 8061647</span></a>
+          <a href="mailto:alirtiqadevelopers@gmail.com?subject=Madarsa%20Management%20System%20Inquiry" class="btn btn-ghost btn-icon email-link" title="Send email inquiry" data-i18n-title="cta.emailTitle"><img src="../images/mail.png" alt="" loading="lazy" decoding="async"><span data-i18n="cta.email">Send Email Inquiry</span></a>
         </div></div>
       </section>
     </div>
   </main>
-  <footer><p>&copy; <span id="year"></span> Al-Irtiqa Developers &bull; <a href="../index.html#products">Back to Products</a></p></footer>
+  <footer><p data-i18n-html="footer.product">&copy; <span id="year"></span> Al-Irtiqa Developers &bull; <a href="../index.html#products">Back to Products</a></p></footer>
   <script src="../js/motion.js"></script>
+  <script src="../js/i18n/common.js"></script>
+  <script src="../js/i18n/madarsa-management.js"></script>
+  <script src="../js/site-controls.js"></script>
   <script src="../js/madarsa.js"></script>
+  <a href="https://wa.me/923488061647?text=Hi%20Al-Irtiqa%20Developers%2C%20I%20would%20like%20to%20inquire%20about%20your%20software." target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat on WhatsApp" title="Chat on WhatsApp" data-i18n-aria="wa.floatAria" data-i18n-title="wa.floatTitle">
+    <img src="../images/whatsapp.png" alt="" loading="lazy" decoding="async">
+  </a>
 </body>
 </html>

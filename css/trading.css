@@ -124,10 +124,10 @@
 .order-flow {
   margin: 0;
   padding: clamp(16px, 3.1vw, 32px);
-  border: 1px solid rgba(53, 221, 226, 0.28);
+  border: 1px solid var(--border);
   border-radius: 18px;
   background: radial-gradient(ellipse at top right, var(--accent-soft), transparent 68%), var(--bg-raised);
-  box-shadow: 0 20px 52px rgba(0, 0, 0, 0.24);
+  box-shadow: 0 20px 52px var(--shadow-color);
 }
 
 .order-flow figcaption {
@@ -198,7 +198,7 @@
   display: flex;
   align-items: center;
   gap: 14px;
-  border-color: rgba(53, 221, 226, 0.45);
+  border-color: var(--accent);
 }
 
 .flow-destination img {
@@ -379,7 +379,7 @@
 
 .cat-btn.active {
   background: var(--accent);
-  color: #06141D;
+  color: var(--btn-primary-text);
   border-color: var(--accent);
   font-weight: 600;
 }
@@ -403,9 +403,9 @@
 }
 
 .feature-card:hover {
-  border-color: rgba(53, 221, 226, 0.4);
+  border-color: var(--accent);
   transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 10px 24px var(--shadow-color);
 }
 
 .feature-card-header {
@@ -421,7 +421,7 @@
   font-weight: 600;
   color: var(--accent);
   background: var(--accent-soft);
-  border: 1px solid rgba(53, 221, 226, 0.3);
+  border: 1px solid var(--border);
   padding: 3px 9px;
   border-radius: 4px;
 }
@@ -555,14 +555,14 @@
 
 /* CTA Showcase Box */
 .cta-banner {
-  background: linear-gradient(135deg, #102B40, #0A1B2B);
-  border: 1px solid rgba(53, 221, 226, 0.3);
+  background: var(--cta-bg);
+  border: 1px solid var(--border);
   border-radius: 12px;
   padding: 48px;
   text-align: center;
   position: relative;
   overflow: hidden;
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 16px 36px var(--shadow-color);
 }
 
 .cta-banner::before {
@@ -633,4 +633,42 @@
     text-align: center;
     justify-content: center;
   }
+}
+
+[data-theme="light"] .bilingual-badge {
+  background: rgba(16, 138, 66, 0.1);
+  color: #0E7A3A;
+  border-color: rgba(16, 138, 66, 0.3);
+}
+
+/* ===== RTL & Urdu Refinements for Product Pages ===== */
+html[dir="rtl"] .search-box input {
+  padding: 11px 40px 11px 16px;
+}
+
+html[dir="rtl"] .search-box .search-icon {
+  left: auto;
+  right: 14px;
+}
+
+html[dir="rtl"] .bilingual-badge {
+  margin-left: 0;
+  margin-right: 8px;
+}
+
+html[lang="ur"] .product-hero h1 {
+  line-height: 1.45;
+}
+
+html[lang="ur"] .feature-card h3,
+html[lang="ur"] .spotlight-card h3,
+html[lang="ur"] .fit-card h4 {
+  line-height: 1.6;
+}
+
+html[lang="ur"] .feature-card p,
+html[lang="ur"] .spotlight-card p,
+html[lang="ur"] .fit-card p,
+html[lang="ur"] .highlight-list li {
+  line-height: 1.95;
 }

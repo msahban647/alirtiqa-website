@@ -5,103 +5,134 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Employee Attendance System | Al-Irtiqa Developers</title>
   <meta name="description" content="Explore the Al-Irtiqa Employee Attendance System: fingerprint, barcode and QR code attendance, in/out tracking, per-minute pay and overtime, automatic payable calculations, employee ledgers and advances." />
+  <!-- Canonical & Open Graph / Twitter Meta Tags -->
+  <link rel="canonical" href="https://alirtiqa.pk/pages/employee-attendance.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Al-Irtiqa Developers" />
+  <meta property="og:title" content="Employee Attendance System | Al-Irtiqa Developers" />
+  <meta property="og:description" content="Explore the Al-Irtiqa Employee Attendance System: fingerprint, barcode and QR code attendance, in/out tracking, per-minute pay and overtime, automatic payable calculations, employee ledgers and advances." />
+  <meta property="og:url" content="https://alirtiqa.pk/pages/employee-attendance.html" />
+  <meta property="og:image" content="https://alirtiqa.pk/images/logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Employee Attendance System | Al-Irtiqa Developers" />
+  <meta name="twitter:description" content="Explore the Al-Irtiqa Employee Attendance System: fingerprint, barcode and QR code attendance, in/out tracking, per-minute pay and overtime, automatic payable calculations, employee ledgers and advances." />
+  <meta name="twitter:image" content="https://alirtiqa.pk/images/logo.png" />
   <link rel="icon" type="image/png" href="../images/logo.png" />
   <link rel="apple-touch-icon" href="../images/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var t = localStorage.getItem('alirtiqa_theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+      var l = localStorage.getItem('alirtiqa_lang') || 'en';
+      document.documentElement.lang = l;
+      document.documentElement.dir = l === 'ur' ? 'rtl' : 'ltr';
+    })();
+  </script>
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/trading.css">
 </head>
 <body>
   <header id="site-header">
     <div class="header-inner">
-      <a href="../index.html#home" class="brand" title="Al-Irtiqa Developers Home">
+      <a href="../index.html#home" class="brand" title="Al-Irtiqa Developers Home" data-i18n-title="brand.title">
         <img src="../images/logo.png" alt="Al-Irtiqa Developers" class="brand-mark">
-        <span class="brand-text">Al-Irtiqa<em>Developers</em></span>
+        <span class="brand-text" data-i18n-html="brand.html">Al-Irtiqa<em>Developers</em></span>
       </a>
       <nav id="site-nav" aria-label="Primary navigation">
-        <a href="../index.html#home">Home</a>
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#products" class="active">Products</a>
-        <a href="../index.html#contact">Contact</a>
+        <a href="../index.html#home" data-i18n="nav.home">Home</a>
+        <a href="../index.html#about" data-i18n="nav.about">About</a>
+        <a href="../index.html#products" class="active" data-i18n="nav.products">Products</a>
+        <a href="../index.html#contact" data-i18n="nav.contact">Contact</a>
       </nav>
-      <button id="nav-toggle" aria-label="Toggle menu" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+            <div class="header-controls">
+        <button id="theme-toggle" class="header-control-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"></button>
+        <button id="lang-toggle" class="header-control-btn" type="button" aria-label="Switch language to Urdu" title="اردو میں دیکھیں">اردو</button>
+        <button id="nav-toggle" aria-label="Toggle menu" data-i18n-aria="nav.toggle" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
     </div>
   </header>
 
   <main class="product-page">
     <div class="product-container">
       <nav class="breadcrumb-nav" aria-label="Breadcrumb">
-        <a href="../index.html">Home</a><span class="sep">/</span><a href="../index.html#products">Products</a><span class="sep">/</span><span class="current">Employee Attendance System</span>
+        <a href="../index.html" data-i18n="breadcrumb.home">Home</a><span class="sep">/</span><a href="../index.html#products" data-i18n="breadcrumb.products">Products</a><span class="sep">/</span><span class="current" data-i18n="atd.current">Employee Attendance System</span>
       </nav>
 
       <section class="product-hero" id="overview">
         <div class="hero-left">
-          <div class="hero-badge"><span class="pulse-dot"></span><span>WORKFORCE • ATTENDANCE &amp; PAYROLL</span></div>
-          <h1>Employee Attendance System</h1>
-          <p class="hero-desc">Record employee attendance using fingerprint, barcode, or QR code scanning. Track in and out times, calculate regular and overtime pay by the minute, and keep employee balances, payments, advances, and loans organized in ledgers.</p>
+          <div class="hero-badge"><span class="pulse-dot"></span><span data-i18n="atd.badge">WORKFORCE • ATTENDANCE &amp; PAYROLL</span></div>
+          <h1 data-i18n="atd.h1">Employee Attendance System</h1>
+          <p class="hero-desc" data-i18n="atd.desc">Record employee attendance using fingerprint, barcode, or QR code scanning. Track in and out times, calculate regular and overtime pay by the minute, and keep employee balances, payments, advances, and loans organized in ledgers.</p>
           <div class="hero-buttons">
-            <a href="https://wa.me/923488061647?text=Hi%2C%20I%20am%20interested%20in%20a%20demo%20of%20the%20Employee%20Attendance%20System." target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-icon"><img src="../images/whatsapp.png" alt=""><span>Request a Demo</span></a>
-            <a href="#features" class="btn btn-ghost">Explore all 8 functions &darr;</a>
+            <a href="https://wa.me/923488061647?text=Hi%2C%20I%20am%20interested%20in%20a%20demo%20of%20the%20Employee%20Attendance%20System." target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-icon"><img src="../images/whatsapp.png" alt=""><span data-i18n="cta.requestDemo">Request a Demo</span></a>
+            <a href="#features" class="btn btn-ghost" data-i18n-html="atd.btnExplore">Explore all 8 functions &darr;</a>
           </div>
           <div class="hero-stats-row">
-            <div class="hero-stat-card"><span class="val">3 Methods</span><span class="lbl">Fingerprint, barcode, QR</span></div>
-            <div class="hero-stat-card"><span class="val">In &amp; Out</span><span class="lbl">Time tracking</span></div>
-            <div class="hero-stat-card"><span class="val">Per Minute</span><span class="lbl">Regular &amp; overtime pay</span></div>
-            <div class="hero-stat-card"><span class="val">Employee</span><span class="lbl">Ledgers &amp; advances</span></div>
+            <div class="hero-stat-card"><span class="val" data-i18n="atd.s1.val">3 Methods</span><span class="lbl" data-i18n="atd.s1.lbl">Fingerprint, barcode, QR</span></div>
+            <div class="hero-stat-card"><span class="val" data-i18n="atd.s2.val">In &amp; Out</span><span class="lbl" data-i18n="atd.s2.lbl">Time tracking</span></div>
+            <div class="hero-stat-card"><span class="val" data-i18n="atd.s3.val">Per Minute</span><span class="lbl" data-i18n="atd.s3.lbl">Regular &amp; overtime pay</span></div>
+            <div class="hero-stat-card"><span class="val" data-i18n="atd.s4.val">Employee</span><span class="lbl" data-i18n="atd.s4.lbl">Ledgers &amp; advances</span></div>
           </div>
         </div>
         <div class="hero-right">
           <div class="hero-visual-card">
             <div class="card-header-bar">
-              <div class="product-icon-brand"><img src="../images/employee.png" alt=""><div><div class="title">Attendance &amp; Payroll</div><div class="subtitle">SCAN • TRACK • CALCULATE</div></div></div>
-              <span class="status-pill">Workforce records</span>
+              <div class="product-icon-brand"><img src="../images/employee.png" alt=""><div><div class="title" data-i18n="atd.cardTitle">Attendance &amp; Payroll</div><div class="subtitle" data-i18n="atd.cardSub">SCAN • TRACK • CALCULATE</div></div></div>
+              <span class="status-pill" data-i18n="atd.pill">Workforce records</span>
             </div>
             <div class="hero-flow-list">
-              <div class="flow-step"><div class="flow-step-icon">01</div><div class="flow-step-text"><strong>Scan Attendance</strong><span>Fingerprint, barcode, or QR code check-in.</span></div></div>
-              <div class="flow-step"><div class="flow-step-icon">02</div><div class="flow-step-text"><strong>Track In &amp; Out Times</strong><span>Keep employee arrival and departure times.</span></div></div>
-              <div class="flow-step"><div class="flow-step-icon">03</div><div class="flow-step-text"><strong>Calculate Regular &amp; Overtime Pay</strong><span>Apply per-minute rates to time worked.</span></div></div>
-              <div class="flow-step"><div class="flow-step-icon">04</div><div class="flow-step-text"><strong>Calculate Payable on Clock-Out</strong><span>Automatically calculate the payable amount at OUT.</span></div></div>
-              <div class="flow-step"><div class="flow-step-icon">05</div><div class="flow-step-text"><strong>Manage Ledgers &amp; Advances</strong><span>Record payments, balances, loans, and advances.</span></div></div>
+              <div class="flow-step"><div class="flow-step-icon">01</div><div class="flow-step-text"><strong data-i18n="atd.f1.t">Scan Attendance</strong><span data-i18n="atd.f1.d">Fingerprint, barcode, or QR code check-in.</span></div></div>
+              <div class="flow-step"><div class="flow-step-icon">02</div><div class="flow-step-text"><strong data-i18n="atd.f2.t">Track In &amp; Out Times</strong><span data-i18n="atd.f2.d">Keep employee arrival and departure times.</span></div></div>
+              <div class="flow-step"><div class="flow-step-icon">03</div><div class="flow-step-text"><strong data-i18n="atd.f3.t">Calculate Regular &amp; Overtime Pay</strong><span data-i18n="atd.f3.d">Apply per-minute rates to time worked.</span></div></div>
+              <div class="flow-step"><div class="flow-step-icon">04</div><div class="flow-step-text"><strong data-i18n="atd.f4.t">Calculate Payable on Clock-Out</strong><span data-i18n="atd.f4.d">Automatically calculate the payable amount at OUT.</span></div></div>
+              <div class="flow-step"><div class="flow-step-icon">05</div><div class="flow-step-text"><strong data-i18n="atd.f5.t">Manage Ledgers &amp; Advances</strong><span data-i18n="atd.f5.d">Record payments, balances, loans, and advances.</span></div></div>
             </div>
           </div>
         </div>
       </section>
 
       <section class="page-section" id="benefits">
-        <div class="page-section-head"><span class="section-kicker">Attendance to Payable</span><h2>Connect worked time with employee accounts</h2><p>Capture attendance, calculate pay according to regular and overtime rates, then keep payments and outstanding balances visible in employee ledgers.</p></div>
+        <div class="page-section-head"><span class="section-kicker" data-i18n="atd.sec1.k">Attendance to Payable</span><h2 data-i18n="atd.sec1.h">Connect worked time with employee accounts</h2><p data-i18n="atd.sec1.p">Capture attendance, calculate pay according to regular and overtime rates, then keep payments and outstanding balances visible in employee ledgers.</p></div>
         <div class="spotlight-grid">
-          <article class="spotlight-card"><div class="spotlight-icon">✓</div><h3>Flexible Attendance Scanning</h3><p>Use fingerprint, barcode, or QR code scanning to record employee attendance.</p></article>
-          <article class="spotlight-card"><div class="spotlight-icon">◷</div><h3>Minute-Based Pay</h3><p>Track in and out times and calculate regular and overtime pay using per-minute rates.</p></article>
-          <article class="spotlight-card"><div class="spotlight-icon">▤</div><h3>Ledgers, Payments &amp; Advances</h3><p>Record payable amounts, add ledger entries, balance accounts after payment, and manage advances or loans.</p></article>
+          <article class="spotlight-card"><div class="spotlight-icon">✓</div><h3 data-i18n="atd.sp1.h">Flexible Attendance Scanning</h3><p data-i18n="atd.sp1.p">Use fingerprint, barcode, or QR code scanning to record employee attendance.</p></article>
+          <article class="spotlight-card"><div class="spotlight-icon">◷</div><h3 data-i18n="atd.sp2.h">Minute-Based Pay</h3><p data-i18n="atd.sp2.p">Track in and out times and calculate regular and overtime pay using per-minute rates.</p></article>
+          <article class="spotlight-card"><div class="spotlight-icon">▤</div><h3 data-i18n="atd.sp3.h">Ledgers, Payments &amp; Advances</h3><p data-i18n="atd.sp3.p">Record payable amounts, add ledger entries, balance accounts after payment, and manage advances or loans.</p></article>
         </div>
       </section>
 
       <section class="page-section" id="features">
-        <div class="page-section-head"><span class="section-kicker">System Functions</span><h2>Eight functions for attendance and employee pay</h2><p>From clock-in to ledger balance, manage the attendance and payment workflow in one system.</p></div>
+        <div class="page-section-head"><span class="section-kicker" data-i18n="atd.sec2.k">System Functions</span><h2 data-i18n="atd.sec2.h">Eight functions for attendance and employee pay</h2><p data-i18n="atd.sec2.p">From clock-in to ledger balance, manage the attendance and payment workflow in one system.</p></div>
         <div class="features-grid" id="features-container">
-          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge">Function #01</span><span class="feature-tag-badge">Attendance</span></div><h3>Fingerprint, Barcode &amp; QR Code Scanning</h3><p>Record employee attendance by scanning a fingerprint, barcode, or QR code.</p><ul class="highlight-list"><li>Multiple attendance scanning methods</li><li>Quick employee identification</li></ul></article>
-          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge">Function #02</span><span class="feature-tag-badge">Time tracking</span></div><h3>In &amp; Out Time Tracking</h3><p>Capture employee check-in and check-out times to track time worked.</p><ul class="highlight-list"><li>Record IN time</li><li>Record OUT time</li></ul></article>
-          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge">Function #03</span><span class="feature-tag-badge">Payroll</span></div><h3>Regular Pay Per Minute</h3><p>Calculate regular salary using a per-minute pay rate.</p><ul class="highlight-list"><li>Apply a regular per-minute rate</li><li>Base calculation on tracked time</li></ul></article>
-          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge">Function #04</span><span class="feature-tag-badge">Payroll</span></div><h3>Overtime Pay Per Minute</h3><p>Calculate overtime salary using a per-minute overtime rate.</p><ul class="highlight-list"><li>Apply an overtime per-minute rate</li><li>Account for overtime in pay calculations</li></ul></article>
-          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge">Function #05</span><span class="feature-tag-badge">Automatic calculation</span></div><h3>Automatic Payable Calculation on OUT</h3><p>Calculate the employee's payable amount automatically when their OUT time is recorded.</p><ul class="highlight-list"><li>Calculate payable at clock-out</li><li>Use tracked time and configured rates</li></ul></article>
-          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge">Function #06</span><span class="feature-tag-badge">Employee ledger</span></div><h3>Add Amounts to Employee Ledgers</h3><p>Add payable amounts and other entries to an employee's ledger.</p><ul class="highlight-list"><li>Maintain employee account entries</li><li>Keep amounts available for review</li></ul></article>
-          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge">Function #07</span><span class="feature-tag-badge">Payments</span></div><h3>Balance Ledgers After Payments</h3><p>Update employee ledger balances after recording payments.</p><ul class="highlight-list"><li>Record payment against the balance</li><li>Keep account balances up to date</li></ul></article>
-          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge">Function #08</span><span class="feature-tag-badge">Advances &amp; loans</span></div><h3>Advance &amp; Loan Management</h3><p>Manage employee advances and loans in their account records.</p><ul class="highlight-list"><li>Record advances or loans</li><li>Follow amounts through the employee ledger</li></ul></article>
+          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="atd.c1.b">Function #01</span><span class="feature-tag-badge" data-i18n="atd.c1.t">Attendance</span></div><h3 data-i18n="atd.c1.h">Fingerprint, Barcode &amp; QR Code Scanning</h3><p data-i18n="atd.c1.p">Record employee attendance by scanning a fingerprint, barcode, or QR code.</p><ul class="highlight-list"><li data-i18n="atd.c1.l1">Multiple attendance scanning methods</li><li data-i18n="atd.c1.l2">Quick employee identification</li></ul></article>
+          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="atd.c2.b">Function #02</span><span class="feature-tag-badge" data-i18n="atd.c2.t">Time tracking</span></div><h3 data-i18n="atd.c2.h">In &amp; Out Time Tracking</h3><p data-i18n="atd.c2.p">Capture employee check-in and check-out times to track time worked.</p><ul class="highlight-list"><li data-i18n="atd.c2.l1">Record IN time</li><li data-i18n="atd.c2.l2">Record OUT time</li></ul></article>
+          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="atd.c3.b">Function #03</span><span class="feature-tag-badge" data-i18n="atd.c3.t">Payroll</span></div><h3 data-i18n="atd.c3.h">Regular Pay Per Minute</h3><p data-i18n="atd.c3.p">Calculate regular salary using a per-minute pay rate.</p><ul class="highlight-list"><li data-i18n="atd.c3.l1">Apply a regular per-minute rate</li><li data-i18n="atd.c3.l2">Base calculation on tracked time</li></ul></article>
+          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="atd.c4.b">Function #04</span><span class="feature-tag-badge" data-i18n="atd.c4.t">Payroll</span></div><h3 data-i18n="atd.c4.h">Overtime Pay Per Minute</h3><p data-i18n="atd.c4.p">Calculate overtime salary using a per-minute overtime rate.</p><ul class="highlight-list"><li data-i18n="atd.c4.l1">Apply an overtime per-minute rate</li><li data-i18n="atd.c4.l2">Account for overtime in pay calculations</li></ul></article>
+          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="atd.c5.b">Function #05</span><span class="feature-tag-badge" data-i18n="atd.c5.t">Automatic calculation</span></div><h3 data-i18n="atd.c5.h">Automatic Payable Calculation on OUT</h3><p data-i18n="atd.c5.p">Calculate the employee's payable amount automatically when their OUT time is recorded.</p><ul class="highlight-list"><li data-i18n="atd.c5.l1">Calculate payable at clock-out</li><li data-i18n="atd.c5.l2">Use tracked time and configured rates</li></ul></article>
+          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="atd.c6.b">Function #06</span><span class="feature-tag-badge" data-i18n="atd.c6.t">Employee ledger</span></div><h3 data-i18n="atd.c6.h">Add Amounts to Employee Ledgers</h3><p data-i18n="atd.c6.p">Add payable amounts and other entries to an employee's ledger.</p><ul class="highlight-list"><li data-i18n="atd.c6.l1">Maintain employee account entries</li><li data-i18n="atd.c6.l2">Keep amounts available for review</li></ul></article>
+          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="atd.c7.b">Function #07</span><span class="feature-tag-badge" data-i18n="atd.c7.t">Payments</span></div><h3 data-i18n="atd.c7.h">Balance Ledgers After Payments</h3><p data-i18n="atd.c7.p">Update employee ledger balances after recording payments.</p><ul class="highlight-list"><li data-i18n="atd.c7.l1">Record payment against the balance</li><li data-i18n="atd.c7.l2">Keep account balances up to date</li></ul></article>
+          <article class="feature-card"><div class="feature-card-header"><span class="feature-number-badge" data-i18n="atd.c8.b">Function #08</span><span class="feature-tag-badge" data-i18n="atd.c8.t">Advances &amp; loans</span></div><h3 data-i18n="atd.c8.h">Advance &amp; Loan Management</h3><p data-i18n="atd.c8.p">Manage employee advances and loans in their account records.</p><ul class="highlight-list"><li data-i18n="atd.c8.l1">Record advances or loans</li><li data-i18n="atd.c8.l2">Follow amounts through the employee ledger</li></ul></article>
         </div>
       </section>
 
       <section class="page-section" id="demo">
-        <div class="cta-banner"><h2>See the Employee Attendance System in action</h2><p>Contact Al-Irtiqa Developers to discuss attendance scanning, payroll calculations, and employee ledger workflows for your organization.</p><div class="cta-actions">
-          <a href="https://wa.me/923488061647?text=Hi%20Al-Irtiqa%20Developers%2C%20I%20want%20to%20discuss%20a%20demo%20of%20your%20Employee%20Attendance%20System." target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-icon"><img src="../images/whatsapp.png" alt="" loading="lazy" decoding="async"><span>Chat on WhatsApp: +92 348 8061647</span></a>
-          <a href="mailto:alirtiqadevelopers@gmail.com?subject=Employee%20Attendance%20System%20Inquiry" class="btn btn-ghost btn-icon email-link" title="Send email inquiry"><img src="../images/mail.png" alt="" loading="lazy" decoding="async"><span>Send Email Inquiry</span></a>
+        <div class="cta-banner"><h2 data-i18n="atd.cta.h">See the Employee Attendance System in action</h2><p data-i18n="atd.cta.p">Contact Al-Irtiqa Developers to discuss attendance scanning, payroll calculations, and employee ledger workflows for your organization.</p><div class="cta-actions">
+          <a href="https://wa.me/923488061647?text=Hi%20Al-Irtiqa%20Developers%2C%20I%20want%20to%20discuss%20a%20demo%20of%20your%20Employee%20Attendance%20System." target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-icon"><img src="../images/whatsapp.png" alt="" loading="lazy" decoding="async"><span data-i18n="cta.whatsapp">Chat on WhatsApp: +92 348 8061647</span></a>
+          <a href="mailto:alirtiqadevelopers@gmail.com?subject=Employee%20Attendance%20System%20Inquiry" class="btn btn-ghost btn-icon email-link" title="Send email inquiry" data-i18n-title="cta.emailTitle"><img src="../images/mail.png" alt="" loading="lazy" decoding="async"><span data-i18n="cta.email">Send Email Inquiry</span></a>
         </div></div>
       </section>
     </div>
   </main>
-  <footer><p>&copy; <span id="year"></span> Al-Irtiqa Developers &bull; <a href="../index.html#products" style="color: var(--accent); text-decoration: underline;">Back to Products</a></p></footer>
+  <footer><p data-i18n-html="footer.product">&copy; <span id="year"></span> Al-Irtiqa Developers &bull; <a href="../index.html#products" style="color: var(--accent); text-decoration: underline;">Back to Products</a></p></footer>
   <script src="../js/motion.js"></script>
+  <script src="../js/i18n/common.js"></script>
+  <script src="../js/i18n/employee-attendance.js"></script>
+  <script src="../js/site-controls.js"></script>
   <script src="../js/main.js"></script>
+  <a href="https://wa.me/923488061647?text=Hi%20Al-Irtiqa%20Developers%2C%20I%20would%20like%20to%20inquire%20about%20your%20software." target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat on WhatsApp" title="Chat on WhatsApp" data-i18n-aria="wa.floatAria" data-i18n-title="wa.floatTitle">
+    <img src="../images/whatsapp.png" alt="" loading="lazy" decoding="async">
+  </a>
 </body>
 </html>

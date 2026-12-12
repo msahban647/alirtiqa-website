@@ -32,3 +32,7 @@
   .product-page .faq-question { padding: 16px; }
   .product-page .faq-answer { padding: 0 16px 16px; }
 }
+
+html[dir="rtl"] .product-page .faq-question {
+  text-align: right;
+}

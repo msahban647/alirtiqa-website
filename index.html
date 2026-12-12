@@ -7,6 +7,18 @@
   <title>Al-Irtiqa Developers | Enterprise Software &amp; Automation Systems</title>
   <meta name="description"
     content="Al-Irtiqa Developers builds desktop and enterprise automation products — ERP, Qurbani, attendance, education and backup systems." />
+  <!-- Canonical & Open Graph / Twitter Meta Tags -->
+  <link rel="canonical" href="https://alirtiqa.pk/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Al-Irtiqa Developers" />
+  <meta property="og:title" content="Al-Irtiqa Developers | Enterprise Software &amp; Automation Systems" />
+  <meta property="og:description" content="Al-Irtiqa Developers builds desktop and enterprise automation products — ERP, Qurbani, attendance, education and backup systems." />
+  <meta property="og:url" content="https://alirtiqa.pk/" />
+  <meta property="og:image" content="https://alirtiqa.pk/images/logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Al-Irtiqa Developers | Enterprise Software &amp; Automation Systems" />
+  <meta name="twitter:description" content="Al-Irtiqa Developers builds desktop and enterprise automation products — ERP, Qurbani, attendance, education and backup systems." />
+  <meta name="twitter:image" content="https://alirtiqa.pk/images/logo.png" />
 
   <!-- Favicon / Browser Icon -->
   <link rel="icon" type="image/png" href="images/logo.png" />
@@ -15,8 +27,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap"
     rel="stylesheet">
+  <script>
+    (function () {
+      var t = localStorage.getItem('alirtiqa_theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+      var l = localStorage.getItem('alirtiqa_lang') || 'en';
+      document.documentElement.lang = l;
+      document.documentElement.dir = l === 'ur' ? 'rtl' : 'ltr';
+    })();
+  </script>
   <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -26,17 +47,21 @@
     <div class="header-inner">
       <a href="#home" class="brand">
         <img src="images/logo.png" alt="Al-Irtiqa Developers" class="brand-mark">
-        <span class="brand-text">Al-Irtiqa<em>Developers</em></span>
+        <span class="brand-text" data-i18n-html="brand.html">Al-Irtiqa<em>Developers</em></span>
       </a>
       <nav id="site-nav" aria-label="Primary navigation">
-        <a href="#home" class="active">Home</a>
-        <a href="#about">About</a>
-        <a href="#products">Products</a>
-        <a href="#contact">Contact</a>
+        <a href="#home" class="active" data-i18n="nav.home">Home</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#products" data-i18n="nav.products">Products</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
-      <button id="nav-toggle" aria-label="Toggle menu" aria-controls="site-nav" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="header-controls">
+        <button id="theme-toggle" class="header-control-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme"></button>
+        <button id="lang-toggle" class="header-control-btn" type="button" aria-label="Switch language to Urdu" title="اردو میں دیکھیں">اردو</button>
+        <button id="nav-toggle" aria-label="Toggle menu" data-i18n-aria="nav.toggle" aria-controls="site-nav" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -44,35 +69,36 @@
   <section id="home">
     <div class="home-inner">
       <div class="home-copy">
-        <h1>Business systems built to run the whole operation, not just a screen.</h1>
-        <p class="lede">
+        <h1 data-i18n="hero.title">Business systems built to run the whole operation, not just a screen.</h1>
+        <p class="lede" data-i18n="hero.lede">
           We design and build desktop and enterprise software — the kind that handles bookings,
           ledgers, attendance and reporting without falling over when the business grows.
         </p>
         <div class="home-actions">
-          <a href="#products" class="btn btn-primary">View our products</a>
-          <a href="#contact" class="btn btn-ghost">Start a project</a>
+          <a href="#products" class="btn btn-primary" data-i18n="hero.ctaProducts">View our products</a>
+          <a href="https://wa.me/923488061647?text=Hi%2C%20I%20would%20like%20to%20request%20a%20free%20demo%20of%20your%20software." target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-icon"><img src="images/whatsapp.png" alt=""><span data-i18n="hero.ctaDemo">Request a Free Demo</span></a>
+          <a href="#contact" class="btn btn-ghost" data-i18n="hero.ctaContact">Start a project</a>
         </div>
         <dl class="home-stats">
           <div>
-            <dt>Products listed</dt>
-            <dd>6</dd>
+            <dt data-i18n="hero.stat1.label">Products listed</dt>
+            <dd data-i18n="hero.stat1.val">6</dd>
           </div>
           <div>
-            <dt>Build approach</dt>
-            <dd>Fully custom</dd>
+            <dt data-i18n="hero.stat2.label">Build approach</dt>
+            <dd data-i18n="hero.stat2.val">Fully custom</dd>
           </div>
           <div>
-            <dt>Response time</dt>
-            <dd>&lt; 24 hrs</dd>
+            <dt data-i18n="hero.stat3.label">Response time</dt>
+            <dd data-i18n="hero.stat3.val">&lt; 24 hrs</dd>
           </div>
         </dl>
       </div>
 
       <div class="home-diagram">
         <svg viewBox="0 0 560 520" class="schematic" role="group" aria-labelledby="product-diagram-title product-diagram-description">
-          <title id="product-diagram-title">Al-Irtiqa product links</title>
-          <desc id="product-diagram-description">Select one of the six product circles around the Al-Irtiqa core to open its details page.</desc>
+          <title id="product-diagram-title" data-i18n="diagram.title">Al-Irtiqa product links</title>
+          <desc id="product-diagram-description" data-i18n="diagram.desc">Select one of the six product circles around the Al-Irtiqa core to open its details page.</desc>
           <defs>
             <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
               <path d="M 28 0 L 0 0 0 28" fill="none" stroke="var(--grid-line)" stroke-width="1" />
@@ -91,28 +117,28 @@
 
           <g class="core">
             <circle cx="280" cy="260" r="46" />
-            <text x="280" y="255">AL-IRTIQA</text>
-            <text x="280" y="272">CORE</text>
+            <text x="280" y="255" data-i18n="diagram.coreTop">AL-IRTIQA</text>
+            <text x="280" y="272" data-i18n="diagram.coreBottom">CORE</text>
           </g>
 
-          <a class="product-node-link" href="pages/trading-inventory.html" aria-label="Open Trading and Inventory ERP details">
+          <a class="product-node-link" href="pages/trading-inventory.html" aria-label="Open Trading and Inventory ERP details" data-i18n-aria="diagram.node.erp">
             <g class="node node-interactive" transform="translate(280,55)">
               <circle r="26" /><text y="5">ERP</text>
             </g>
           </a>
-          <a class="product-node-link" href="pages/travel-agency.html" aria-label="Open Travel Agency ERP details">
+          <a class="product-node-link" href="pages/travel-agency.html" aria-label="Open Travel Agency ERP details" data-i18n-aria="diagram.node.trv">
             <g class="node node-interactive" transform="translate(458,158)"><circle r="26" /><text y="5">TRV</text></g>
           </a>
-          <a class="product-node-link" href="pages/qurbani-management.html" aria-label="Open Qurbani Management Software details">
+          <a class="product-node-link" href="pages/qurbani-management.html" aria-label="Open Qurbani Management Software details" data-i18n-aria="diagram.node.qrb">
             <g class="node node-interactive" transform="translate(458,363)"><circle r="26" /><text y="5">QRB</text></g>
           </a>
-          <a class="product-node-link" href="pages/madarsa-management.html" aria-label="Open Madarsa Management System details">
+          <a class="product-node-link" href="pages/madarsa-management.html" aria-label="Open Madarsa Management System details" data-i18n-aria="diagram.node.mds">
             <g class="node node-interactive" transform="translate(280,465)"><circle r="26" /><text y="5">MDS</text></g>
           </a>
-          <a class="product-node-link" href="pages/database-backup-restore.html" aria-label="Open Database Backup and Restore Utility details">
+          <a class="product-node-link" href="pages/database-backup-restore.html" aria-label="Open Database Backup and Restore Utility details" data-i18n-aria="diagram.node.bkp">
             <g class="node node-interactive" transform="translate(102,363)"><circle r="26" /><text y="5">BKP</text></g>
           </a>
-          <a class="product-node-link" href="pages/employee-attendance.html" aria-label="Open Employee Attendance System details">
+          <a class="product-node-link" href="pages/employee-attendance.html" aria-label="Open Employee Attendance System details" data-i18n-aria="diagram.node.atd">
             <g class="node node-interactive" transform="translate(102,158)"><circle r="26" /><text y="5">ATD</text></g>
           </a>
         </svg>
@@ -124,37 +150,37 @@
   <section id="about">
     <div class="about-inner">
       <div class="about-copy">
-        <h2>About us</h2>
-        <p>
+        <h2 data-i18n="about.title">About us</h2>
+        <p data-i18n="about.p1">
           Al-Irtiqa Developers started with one goal: build software that businesses can actually
           run on, not demo-ware that breaks under real workloads. Every product we ship is judged on
           whether it still works the same way a year in, after real data, real staff turnover and
           real edge cases.
         </p>
-        <p>
+        <p data-i18n="about.p2">
           We take a careful, engineering-first approach to every build — clean interfaces,
           dependable performance, and systems designed to hold up under years of daily use, not
           just look good in a demo.
         </p>
       </div>
       <aside class="spec-sheet">
-        <h3>At a glance</h3>
+        <h3 data-i18n="about.specTitle">At a glance</h3>
         <dl>
           <div>
-            <dt>Focus</dt>
-            <dd>Desktop &amp; enterprise automation</dd>
+            <dt data-i18n="about.spec1.dt">Focus</dt>
+            <dd data-i18n="about.spec1.dd">Desktop &amp; enterprise automation</dd>
           </div>
           <div>
-            <dt>Reporting</dt>
-            <dd>Built-in reporting &amp; analytics</dd>
+            <dt data-i18n="about.spec2.dt">Reporting</dt>
+            <dd data-i18n="about.spec2.dd">Built-in reporting &amp; analytics</dd>
           </div>
           <div>
-            <dt>Delivery</dt>
-            <dd>Custom-built for your workflow</dd>
+            <dt data-i18n="about.spec3.dt">Delivery</dt>
+            <dd data-i18n="about.spec3.dd">Custom-built for your workflow</dd>
           </div>
           <div>
-            <dt>Support</dt>
-            <dd>Direct access to our team</dd>
+            <dt data-i18n="about.spec4.dt">Support</dt>
+            <dd data-i18n="about.spec4.dd">Direct access to our team</dd>
           </div>
         </dl>
       </aside>
@@ -164,21 +190,21 @@
   <!-- ===== PRODUCTS ===== -->
   <section id="products">
     <div class="section-head">
-      <h2>Our products</h2>
-      <p>Explore software for inventory, travel agencies, education, workforce management and more.</p>
+      <h2 data-i18n="products.title">Our products</h2>
+      <p data-i18n="products.subtitle">Explore software for inventory, travel agencies, education, workforce management and more.</p>
     </div>
 
     <div class="module-list">
-      <article class="module module-interactive" onclick="window.location.href='pages/trading-inventory.html'" style="cursor: pointer;" title="Click to view full product details &amp; live demo">
+      <article class="module module-interactive">
         <a href="pages/trading-inventory.html" tabindex="-1" aria-hidden="true">
           <img src="images/trading.png" alt="Trading System Icon" loading="lazy" decoding="async">
         </a>
         <div class="module-body">
-          <div class="module-tag">ERP &bull; Featured Product</div>
-          <h3><a href="pages/trading-inventory.html" class="module-title-link">Trading &amp; Inventory ERP <span class="arrow">&rarr;</span></a></h3>
-          <p>Create sales, purchases, returns, and claims from Android or a browser. Download submitted bills, orders, and recoveries into your desktop ERP.</p>
-          <a href="pages/trading-inventory.html" class="module-cta-link" onclick="event.stopPropagation();">
-            <span>Explore Desktop, Mobile &amp; Web</span>
+          <div class="module-tag" data-i18n-html="p1.tag">ERP &bull; Featured Product</div>
+          <h3><a href="pages/trading-inventory.html" class="module-title-link" data-i18n-html="p1.title">Trading &amp; Inventory ERP <span class="arrow">&rarr;</span></a></h3>
+          <p data-i18n="p1.desc">Create sales, purchases, returns, and claims from Android or a browser. Download submitted bills, orders, and recoveries into your desktop ERP.</p>
+          <a href="pages/trading-inventory.html" class="module-cta-link">
+            <span data-i18n="p1.cta">Explore Desktop, Mobile &amp; Web</span>
             <span class="arrow">&rarr;</span>
           </a>
         </div>
@@ -187,75 +213,125 @@
       <article class="module module-interactive">
         <span class="module-symbol" aria-hidden="true">&#9992;</span>
         <div class="module-body">
-          <div class="module-tag">Ticketing &bull; Hajj &amp; Umrah</div>
-          <h3><a href="pages/travel-agency.html" class="module-title-link">Travel Agency ERP <span class="arrow">&rarr;</span></a></h3>
-          <p>Manage flight bookings, Hajj and Umrah groups, and branch accounting from an English and Urdu web workspace.</p>
+          <div class="module-tag" data-i18n-html="p2.tag">Ticketing &bull; Hajj &amp; Umrah</div>
+          <h3><a href="pages/travel-agency.html" class="module-title-link" data-i18n-html="p2.title">Travel Agency ERP <span class="arrow">&rarr;</span></a></h3>
+          <p data-i18n="p2.desc">Manage flight bookings, Hajj and Umrah groups, and branch accounting from an English and Urdu web workspace.</p>
           <a href="pages/travel-agency.html" class="module-cta-link">
-            <span>Explore travel agency functions</span>
+            <span data-i18n="p2.cta">Explore travel agency functions</span>
             <span class="arrow">&rarr;</span>
           </a>
         </div>
       </article>
 
-      <article class="module module-interactive" onclick="window.location.href='pages/qurbani-management.html'" style="cursor: pointer;" title="Click to view Qurbani Management Software details">
+      <article class="module module-interactive">
         <a href="pages/qurbani-management.html" tabindex="-1" aria-hidden="true">
           <img src="images/qurbani.png" alt="Qurbani Management Icon" loading="lazy" decoding="async">
         </a>
         <div class="module-body">
-          <div class="module-tag">Faith-based ops</div>
-          <h3><a href="pages/qurbani-management.html" class="module-title-link">Qurbani Management Software <span class="arrow">&rarr;</span></a></h3>
-          <p>Manage yearly participants, animal allocation, Eid expenses, cost estimates, butcher workflows, and participant updates.</p>
-          <a href="pages/qurbani-management.html" class="module-cta-link" onclick="event.stopPropagation();">
-            <span>Explore Qurbani management functions</span>
+          <div class="module-tag" data-i18n="p3.tag">Faith-based ops</div>
+          <h3><a href="pages/qurbani-management.html" class="module-title-link" data-i18n-html="p3.title">Qurbani Management Software <span class="arrow">&rarr;</span></a></h3>
+          <p data-i18n="p3.desc">Manage yearly participants, animal allocation, Eid expenses, cost estimates, butcher workflows, and participant updates.</p>
+          <a href="pages/qurbani-management.html" class="module-cta-link">
+            <span data-i18n="p3.cta">Explore Qurbani management functions</span>
             <span class="arrow">&rarr;</span>
           </a>
         </div>
       </article>
 
-      <article class="module module-interactive" onclick="window.location.href='pages/employee-attendance.html'" style="cursor: pointer;" title="Click to view Employee Attendance System details">
+      <article class="module module-interactive">
         <a href="pages/employee-attendance.html" tabindex="-1" aria-hidden="true">
           <img src="images/employee.png" alt="Employee Attendance Icon" loading="lazy" decoding="async">
         </a>
         <div class="module-body">
-          <div class="module-tag">Workforce</div>
-          <h3><a href="pages/employee-attendance.html" class="module-title-link">Employee Attendance System <span class="arrow">&rarr;</span></a></h3>
-          <p>Fingerprint, barcode, and QR code attendance with in/out tracking, minute-based pay,
+          <div class="module-tag" data-i18n="p4.tag">Workforce</div>
+          <h3><a href="pages/employee-attendance.html" class="module-title-link" data-i18n-html="p4.title">Employee Attendance System <span class="arrow">&rarr;</span></a></h3>
+          <p data-i18n="p4.desc">Fingerprint, barcode, and QR code attendance with in/out tracking, minute-based pay,
             overtime, and employee ledger management.</p>
-          <a href="pages/employee-attendance.html" class="module-cta-link" onclick="event.stopPropagation();">
-            <span>Explore attendance &amp; payroll functions</span>
+          <a href="pages/employee-attendance.html" class="module-cta-link">
+            <span data-i18n="p4.cta">Explore attendance &amp; payroll functions</span>
             <span class="arrow">&rarr;</span>
           </a>
         </div>
       </article>
 
-      <article class="module module-interactive" onclick="window.location.href='pages/database-backup-restore.html'" style="cursor: pointer;" title="Click to view Database Backup &amp; Restore Utility details">
+      <article class="module module-interactive">
         <a href="pages/database-backup-restore.html" tabindex="-1" aria-hidden="true">
           <img src="images/backup.png" alt="Database Backup Icon" loading="lazy" decoding="async">
         </a>
         <div class="module-body">
-          <div class="module-tag">Data protection</div>
-          <h3><a href="pages/database-backup-restore.html" class="module-title-link">Database Backup &amp; Restore Utility <span class="arrow">&rarr;</span></a></h3>
-          <p>An automatic backup and restore utility app included with every product to help protect your data.</p>
-          <a href="pages/database-backup-restore.html" class="module-cta-link" onclick="event.stopPropagation();">
-            <span>Learn about backup &amp; restore</span>
+          <div class="module-tag" data-i18n="p5.tag">Data protection</div>
+          <h3><a href="pages/database-backup-restore.html" class="module-title-link" data-i18n-html="p5.title">Database Backup &amp; Restore Utility <span class="arrow">&rarr;</span></a></h3>
+          <p data-i18n="p5.desc">An automatic backup and restore utility app included with every product to help protect your data.</p>
+          <a href="pages/database-backup-restore.html" class="module-cta-link">
+            <span data-i18n="p5.cta">Learn about backup &amp; restore</span>
             <span class="arrow">&rarr;</span>
           </a>
         </div>
       </article>
 
-      <article class="module module-interactive" onclick="window.location.href='pages/madarsa-management.html'" style="cursor: pointer;" title="Click to view Madarsa Management System details">
+      <article class="module module-interactive">
         <a href="pages/madarsa-management.html" tabindex="-1" aria-hidden="true">
           <img src="images/madarsa.png" alt="Madarsa Management Icon" loading="lazy" decoding="async">
         </a>
         <div class="module-body">
-          <div class="module-tag">Education</div>
-          <h3><a href="pages/madarsa-management.html" class="module-title-link">Madarsa Management System <span class="arrow">&rarr;</span></a></h3>
-          <p>A dedicated system covering the daily administrative programs a madarsa runs, in one
+          <div class="module-tag" data-i18n="p6.tag">Education</div>
+          <h3><a href="pages/madarsa-management.html" class="module-title-link" data-i18n-html="p6.title">Madarsa Management System <span class="arrow">&rarr;</span></a></h3>
+          <p data-i18n="p6.desc">A dedicated system covering the daily administrative programs a madarsa runs, in one
             consistent tool instead of scattered registers.</p>
-          <a href="pages/madarsa-management.html" class="module-cta-link" onclick="event.stopPropagation();">
-            <span>Explore the Madarsa Management System</span>
+          <a href="pages/madarsa-management.html" class="module-cta-link">
+            <span data-i18n="p6.cta">Explore the Madarsa Management System</span>
             <span class="arrow">&rarr;</span>
           </a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq">
+    <div class="section-head">
+      <h2 data-i18n="faq.title">Frequently Asked Questions</h2>
+      <p data-i18n="faq.subtitle">Quick answers about deployment, pricing, data backup, and ongoing support.</p>
+    </div>
+
+    <div class="faq-list">
+      <article class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false">
+          <span data-i18n="faq.q1">Does the software work offline or online?</span>
+          <span aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p data-i18n="faq.a1">Our core desktop systems run reliably offline on your local computer or office network. For remote teams, Trading &amp; Inventory ERP and Travel Agency ERP also include online Android and web browser access that syncs with your system.</p>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false">
+          <span data-i18n="faq.q2">Is it a one-time payment or a monthly subscription?</span>
+          <span aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p data-i18n="faq.a2">Desktop installations are typically available with a one-time setup and license fee, while cloud-hosted or mobile-synced plans can be structured monthly or annually depending on your setup. Contact us for a quote tailored to your workflow.</p>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false">
+          <span data-i18n="faq.q3">How does data backup work?</span>
+          <span aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p data-i18n="faq.a3">Every Al-Irtiqa Developers product comes with our automatic Database Backup &amp; Restore Utility. You can save backups to local folders, external USB drives, or cloud storage and restore your data whenever needed.</p>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false">
+          <span data-i18n="faq.q4">How much support do we get after setup?</span>
+          <span aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p data-i18n="faq.a4">You get direct access to our development team via WhatsApp and email for onboarding, staff training, troubleshooting, and custom feature or report adjustments as your business grows.</p>
         </div>
       </article>
     </div>
@@ -264,26 +340,74 @@
   <!-- ===== CONTACT ===== -->
   <section id="contact">
     <div class="section-head">
-      <h2>Contact us</h2>
-      <p>Have a project in mind? We typically respond within 24 hours.</p>
+      <h2 data-i18n="contact.title">Contact us</h2>
+      <p data-i18n="contact.subtitle">Have a project in mind? We typically respond within 24 hours.</p>
     </div>
 
-    <div class="contact-grid">
-      <a href="mailto:alirtiqadevelopers@gmail.com" class="contact-item email-link" title="Send an email to alirtiqadevelopers@gmail.com">
-        <img src="images/mail.png" alt="Email Icon" loading="lazy" decoding="async"><span>Email</span>
-      </a>
-      <a href="https://wa.me/923488061647" target="_blank" class="contact-item">
-        <img src="images/whatsapp.png" alt="WhatsApp Icon" loading="lazy" decoding="async"><span>WhatsApp</span>
-      </a>
+    <div class="contact-layout">
+      <!-- Free static form service endpoint (FormSubmit; can also be swapped to Formspree or Web3Forms) -->
+      <form id="quick-inquiry-form" class="contact-form-card" action="https://formsubmit.co/ajax/alirtiqadevelopers@gmail.com" method="POST">
+        <h3 data-i18n="form.title">Quick Inquiry Form</h3>
+        <p class="contact-form-sub" data-i18n="form.subtitle">Send your details and our team will get back to you shortly.</p>
+        <input type="hidden" name="_subject" value="New Inquiry from Al-Irtiqa Developers Website">
+        <input type="hidden" name="_captcha" value="false">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="inq-name" data-i18n="form.nameLabel">Name</label>
+            <input id="inq-name" name="name" type="text" required placeholder="Your full name" data-i18n-placeholder="form.namePlaceholder">
+          </div>
+          <div class="form-field">
+            <label for="inq-phone" data-i18n="form.phoneLabel">Phone / WhatsApp</label>
+            <input id="inq-phone" name="phone" type="tel" required placeholder="+92 3XX XXXXXXX" data-i18n-placeholder="form.phonePlaceholder">
+          </div>
+          <div class="form-field form-field-full">
+            <label for="inq-product" data-i18n="form.productLabel">Product of Interest</label>
+            <select id="inq-product" name="product" required>
+              <option value="" data-i18n="form.productDefault">Select a product...</option>
+              <option value="Trading & Inventory ERP" data-i18n="form.optErp">Trading &amp; Inventory ERP</option>
+              <option value="Travel Agency ERP" data-i18n="form.optTrv">Travel Agency ERP</option>
+              <option value="Qurbani Management Software" data-i18n="form.optQrb">Qurbani Management Software</option>
+              <option value="Employee Attendance System" data-i18n="form.optAtd">Employee Attendance System</option>
+              <option value="Database Backup & Restore Utility" data-i18n="form.optBkp">Database Backup &amp; Restore Utility</option>
+              <option value="Madarsa Management System" data-i18n="form.optMds">Madarsa Management System</option>
+              <option value="Custom Software / Other" data-i18n="form.optCustom">Custom Software / Other</option>
+            </select>
+          </div>
+          <div class="form-field form-field-full">
+            <label for="inq-message" data-i18n="form.messageLabel">Message</label>
+            <textarea id="inq-message" name="message" required placeholder="Tell us briefly about your requirements or project..." data-i18n-placeholder="form.messagePlaceholder"></textarea>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary" data-i18n="form.submit">Send Inquiry</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <div class="contact-grid">
+        <a href="mailto:alirtiqadevelopers@gmail.com" class="contact-item email-link" title="Send an email to alirtiqadevelopers@gmail.com">
+          <img src="images/mail.png" alt="Email Icon" loading="lazy" decoding="async"><span data-i18n="contact.email">Email</span>
+        </a>
+        <a href="https://wa.me/923488061647" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <img src="images/whatsapp.png" alt="WhatsApp Icon" loading="lazy" decoding="async"><span data-i18n="contact.whatsapp">WhatsApp</span>
+        </a>
+      </div>
     </div>
   </section>
 
   <footer>
-    <p>© <span id="year"></span> Al-Irtiqa Developers</p>
+    <p data-i18n-html="footer.main">© <span id="year"></span> Al-Irtiqa Developers</p>
   </footer>
 
   <script src="js/motion.js"></script>
+  <script src="js/i18n/common.js"></script>
+  <script src="js/i18n/index.js"></script>
+  <script src="js/site-controls.js"></script>
   <script src="js/main.js"></script>
+
+  <a href="https://wa.me/923488061647?text=Hi%20Al-Irtiqa%20Developers%2C%20I%20would%20like%20to%20inquire%20about%20your%20software." target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat on WhatsApp" title="Chat on WhatsApp" data-i18n-aria="wa.floatAria" data-i18n-title="wa.floatTitle">
+    <img src="images/whatsapp.png" alt="" loading="lazy" decoding="async">
+  </a>
 
 </body>
 
