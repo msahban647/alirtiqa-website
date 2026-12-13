@@ -478,6 +478,17 @@ section { padding: 96px 24px; }
 .contact-item:hover { border-color: var(--accent); }
 .contact-item img { width: 24px; height: 24px; object-fit: contain; }
 .contact-item span { font-weight: 500; }
+.contact-item-whatsapp {
+  border-color: rgba(37, 211, 102, 0.48);
+  background: linear-gradient(135deg, var(--surface), rgba(37, 211, 102, 0.08));
+}
+.contact-item-whatsapp span { display: grid; gap: 3px; }
+.contact-item-whatsapp small {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  font-weight: 400;
+}
+.contact-item-whatsapp:hover { border-color: #25D366; }
 
 /* ===== Footer ===== */
 footer {

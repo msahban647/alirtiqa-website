@@ -15,6 +15,8 @@ window.ALIRTIQA_I18N.common = {
   "cta.email": "ای میل کے ذریعے رابطہ کریں",
   "cta.emailTitle": "ای میل انکوائری بھیجیں",
   "cta.requestDemo": "ڈیمو کی درخواست کریں",
+  "cta.whatsappDemo": "واٹس ایپ پر ڈیمو کی درخواست کریں",
+  "cta.inquiry": "انکوائری فارم پُر کریں",
   "wa.floatAria": "واٹس ایپ پر بات کریں",
   "wa.floatTitle": "واٹس ایپ پر رابطہ کریں"
 };

@@ -4,6 +4,22 @@ if (yearEl) {
   yearEl.textContent = new Date().getFullYear();
 }
 
+// Product pages link to this form with a product slug so visitors do not need
+// to choose the product again after asking for a demo or quote.
+const inquiryProduct = new URLSearchParams(window.location.search).get('product');
+const productValues = {
+  'trading-inventory': 'Trading & Inventory ERP',
+  'travel-agency': 'Travel Agency ERP',
+  'qurbani-management': 'Qurbani Management Software',
+  'employee-attendance': 'Employee Attendance System',
+  'database-backup-restore': 'Database Backup & Restore Utility',
+  'madarsa-management': 'Madarsa Management System'
+};
+const inquiryProductSelect = document.getElementById('inq-product');
+if (inquiryProductSelect && productValues[inquiryProduct]) {
+  inquiryProductSelect.value = productValues[inquiryProduct];
+}
+
 // Give the sticky header a quiet surface cue after leaving the top of the page.
 const siteHeader = document.getElementById('site-header');
 if (siteHeader) {
