@@ -469,13 +469,39 @@ section { padding: 96px 24px; }
 .module-body p { margin: 0; max-width: 60ch; }
 
 .module-interactive {
-  transition: background-color 0.2s ease, transform 0.2s ease, padding 0.2s ease;
+  position: relative;
+  padding-inline: 16px;
+  transition: background-color 220ms ease, transform 220ms cubic-bezier(.2,.65,.25,1), box-shadow 220ms ease;
   border-radius: var(--radius);
 }
 
-.module-interactive:hover {
+.module-interactive::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 14px;
+  bottom: 14px;
+  width: 3px;
+  border-radius: 2px;
+  background: var(--accent);
+  box-shadow: 0 0 12px var(--accent-soft), 0 0 22px var(--accent-soft);
+  opacity: 0;
+  transform: scaleY(0.35);
+  transition: opacity 220ms ease, transform 220ms cubic-bezier(.2,.65,.25,1);
+  pointer-events: none;
+}
+
+.module-interactive:hover,
+.module-interactive:focus-within {
   background: var(--bg-raised);
   transform: translateX(4px);
+  box-shadow: inset 0 0 0 1px var(--border), 0 10px 26px var(--shadow-color);
+}
+
+.module-interactive:hover::before,
+.module-interactive:focus-within::before {
+  opacity: 1;
+  transform: scaleY(1);
 }
 
 .module-interactive .module-title-link {
@@ -492,11 +518,15 @@ section { padding: 96px 24px; }
 
 .module-interactive .arrow {
   display: inline-block;
-  transition: transform 0.2s ease;
+  transition: transform 220ms cubic-bezier(.2,.65,.25,1);
 }
 
 .module-interactive:hover .arrow {
   transform: translateX(4px);
+}
+
+.module-interactive:hover .module-cta-link .arrow {
+  transform: translateX(5px);
 }
 
 .module-cta-link {
@@ -599,7 +629,7 @@ html.has-reveal .scroll-reveal.is-visible {
 #nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 #nav-toggle[aria-expanded="true"] span:last-child { transform: translateY(-5.5px) rotate(-45deg); }
 
-.btn, .contact-item, .module img, .spec-sheet, .hero-stat-card,
+.btn, .contact-item, .module img, .module-symbol, .spec-sheet, .hero-stat-card,
 .spotlight-card, .fit-card, .feature-card, .flow-step,
 .product-page .faq-item, .hero-visual-card {
   transition: transform 220ms cubic-bezier(.2,.65,.25,1),
@@ -608,7 +638,8 @@ html.has-reveal .scroll-reveal.is-visible {
 .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0, 0, 0, .2); }
 .btn:active { transform: translateY(0) scale(.985); box-shadow: none; }
 .contact-item:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0, 0, 0, .2); }
-.module-interactive:hover img { transform: scale(1.06); border-color: var(--accent); }
+.module-interactive:hover img,
+.module-interactive:hover .module-symbol { transform: scale(1.06); border-color: var(--accent); }
 .spec-sheet:hover, .hero-stat-card:hover, .spotlight-card:hover, .fit-card:hover {
   transform: translateY(-3px);
   border-color: var(--accent);
@@ -838,7 +869,13 @@ html[dir="rtl"] .spec-sheet dd {
   text-align: left;
 }
 
-html[dir="rtl"] .module-interactive:hover {
+html[dir="rtl"] .module-interactive::before {
+  left: auto;
+  right: 0;
+}
+
+html[dir="rtl"] .module-interactive:hover,
+html[dir="rtl"] .module-interactive:focus-within {
   transform: translateX(-4px);
 }
 
