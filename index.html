@@ -103,8 +103,50 @@
             <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
               <path d="M 28 0 L 0 0 0 28" fill="none" stroke="var(--grid-line)" stroke-width="1" />
             </pattern>
+            <clipPath id="grid-clip">
+              <rect x="0" y="0" width="560" height="520" />
+            </clipPath>
+            <linearGradient id="pulse-h-ltr" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="var(--accent)" stop-opacity="0" />
+              <stop offset="65%" stop-color="var(--accent)" stop-opacity="0.35" />
+              <stop offset="92%" stop-color="var(--accent)" stop-opacity="0.9" />
+              <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="pulse-h-rtl" x1="100%" y1="0%" x2="0%" y2="0%">
+              <stop offset="0%" stop-color="var(--accent)" stop-opacity="0" />
+              <stop offset="65%" stop-color="var(--accent)" stop-opacity="0.35" />
+              <stop offset="92%" stop-color="var(--accent)" stop-opacity="0.9" />
+              <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="pulse-v-ttb" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="var(--accent)" stop-opacity="0" />
+              <stop offset="65%" stop-color="var(--accent)" stop-opacity="0.35" />
+              <stop offset="92%" stop-color="var(--accent)" stop-opacity="0.9" />
+              <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="pulse-v-btt" x1="0%" y1="100%" x2="0%" y2="0%">
+              <stop offset="0%" stop-color="var(--accent)" stop-opacity="0" />
+              <stop offset="65%" stop-color="var(--accent)" stop-opacity="0.35" />
+              <stop offset="92%" stop-color="var(--accent)" stop-opacity="0.9" />
+              <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+            </linearGradient>
+            <filter id="pulse-glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="1.6" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
           </defs>
-          <rect x="0" y="0" width="560" height="520" fill="url(#grid)" />
+          <rect class="grid-bg" x="0" y="0" width="560" height="520" fill="url(#grid)" />
+
+          <g class="grid-pulses" clip-path="url(#grid-clip)" aria-hidden="true">
+            <rect class="grid-pulse pulse-h-1" x="0" y="111.3" width="76" height="1.4" rx="0.7" fill="url(#pulse-h-ltr)" filter="url(#pulse-glow)" />
+            <rect class="grid-pulse pulse-h-2" x="0" y="223.3" width="64" height="1.4" rx="0.7" fill="url(#pulse-h-rtl)" filter="url(#pulse-glow)" />
+            <rect class="grid-pulse pulse-h-3" x="0" y="391.3" width="80" height="1.4" rx="0.7" fill="url(#pulse-h-ltr)" filter="url(#pulse-glow)" />
+            <rect class="grid-pulse pulse-v-1" x="139.3" y="0" width="1.4" height="72" rx="0.7" fill="url(#pulse-v-ttb)" filter="url(#pulse-glow)" />
+            <rect class="grid-pulse pulse-v-2" x="391.3" y="0" width="1.4" height="68" rx="0.7" fill="url(#pulse-v-btt)" filter="url(#pulse-glow)" />
+          </g>
 
           <g class="links">
             <path d="M280,260 L280,55" />
@@ -116,6 +158,7 @@
           </g>
 
           <g class="core">
+            <circle class="core-aura" cx="280" cy="260" r="54" />
             <circle cx="280" cy="260" r="46" />
             <text x="280" y="255" data-i18n="diagram.coreTop">AL-IRTIQA</text>
             <text x="280" y="272" data-i18n="diagram.coreBottom">CORE</text>

@@ -247,7 +247,48 @@ section { padding: 96px 24px; }
 }
 
 .schematic { width: 100%; height: auto; overflow: visible; }
-.schematic rect { opacity: 0.6; }
+.schematic .grid-bg { opacity: 0.6; }
+
+.schematic .grid-pulse {
+  opacity: 0;
+  will-change: transform, opacity;
+}
+.schematic .pulse-h-1 { animation: grid-sweep-ltr 7.5s linear infinite; }
+.schematic .pulse-h-2 { animation: grid-sweep-rtl 9s linear infinite 3.6s; }
+.schematic .pulse-h-3 { animation: grid-sweep-ltr 8.2s linear infinite 1.8s; }
+.schematic .pulse-v-1 { animation: grid-sweep-ttb 8.6s linear infinite 2.4s; }
+.schematic .pulse-v-2 { animation: grid-sweep-btt 9.4s linear infinite 5s; }
+
+@keyframes grid-sweep-ltr {
+  0% { transform: translateX(-85px); opacity: 0; }
+  8% { opacity: 0.48; }
+  68% { opacity: 0.48; }
+  76% { transform: translateX(570px); opacity: 0; }
+  100% { transform: translateX(570px); opacity: 0; }
+}
+@keyframes grid-sweep-rtl {
+  0% { transform: translateX(570px); opacity: 0; }
+  8% { opacity: 0.42; }
+  68% { opacity: 0.42; }
+  76% { transform: translateX(-85px); opacity: 0; }
+  100% { transform: translateX(-85px); opacity: 0; }
+}
+@keyframes grid-sweep-ttb {
+  0% { transform: translateY(-80px); opacity: 0; }
+  8% { opacity: 0.44; }
+  68% { opacity: 0.44; }
+  76% { transform: translateY(530px); opacity: 0; }
+  100% { transform: translateY(530px); opacity: 0; }
+}
+@keyframes grid-sweep-btt {
+  0% { transform: translateY(530px); opacity: 0; }
+  8% { opacity: 0.4; }
+  68% { opacity: 0.4; }
+  76% { transform: translateY(-80px); opacity: 0; }
+  100% { transform: translateY(-80px); opacity: 0; }
+}
+[data-theme="light"] .schematic .grid-pulses { opacity: 0.72; }
+
 .schematic .links path {
   fill: none;
   stroke: var(--link-stroke);
@@ -263,7 +304,21 @@ section { padding: 96px 24px; }
 
 @keyframes draw { to { stroke-dashoffset: 0; } }
 
-.schematic .core circle {
+.schematic .core .core-aura {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1;
+  opacity: 0.16;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: core-breathe 4.6s ease-in-out infinite;
+}
+@keyframes core-breathe {
+  0%, 100% { opacity: 0.12; transform: scale(0.98); }
+  50% { opacity: 0.36; transform: scale(1.04); }
+}
+
+.schematic .core circle:not(.core-aura) {
   fill: var(--accent-soft);
   stroke: var(--accent);
   stroke-width: 1.6;
@@ -288,9 +343,15 @@ section { padding: 96px 24px; }
 .schematic .node-interactive {
   cursor: pointer;
 }
+.schematic .node-interactive circle {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: fill 220ms ease, stroke 220ms ease, transform 220ms cubic-bezier(.2,.65,.25,1);
+}
 .schematic .node-interactive:hover circle {
   stroke: var(--accent);
   fill: var(--accent-soft);
+  transform: scale(1.06);
 }
 .schematic .node-interactive:hover text {
   fill: var(--accent);
@@ -311,6 +372,8 @@ section { padding: 96px 24px; }
 
 @media (prefers-reduced-motion: reduce) {
   .schematic .links path { animation: none; stroke-dashoffset: 0; }
+  .schematic .grid-pulse,
+  .schematic .core .core-aura { animation: none; opacity: 0; }
 }
 
 /* ===== About ===== */
