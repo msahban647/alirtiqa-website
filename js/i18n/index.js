@@ -13,6 +13,8 @@ window.ALIRTIQA_I18N.page = {
   "hero.stat2.val": "مکمل کسٹم",
   "hero.stat3.label": "جوابی وقت",
   "hero.stat3.val": "24 گھنٹے سے کم",
+  "hero.stat4.label": "مطمئن صارفین",
+  "hero.stat4.val": "70+",
   "diagram.title": "الارتقاء مصنوعات کے لنکس",
   "diagram.desc": "الارتقاء کور کے گرد موجود چھ مصنوعات کے دائروں میں سے کسی پر کلک کر کے اس کی تفصیلات دیکھیں۔",
   "diagram.coreTop": "الارتقاء",

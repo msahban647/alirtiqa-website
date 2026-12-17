@@ -30,3 +30,31 @@ if (!reduceMotion && 'IntersectionObserver' in window && revealTargets.length) {
     revealObserver.observe(element);
   });
 }
+
+// Hero stats subtle count-up on load (respects reduced motion)
+const statValues = document.querySelectorAll('.home-stats dd');
+if (!reduceMotion && statValues.length) {
+  statValues.forEach(dd => {
+    const raw = dd.textContent.trim();
+    const match = raw.match(/^(.*?)(\d+)(.*)$/);
+    if (!match) return;
+    const [, prefix, numStr, suffix] = match;
+    const target = parseInt(numStr, 10);
+    if (!target || target <= 1) return;
+
+    const duration = 700;
+    const start = performance.now();
+    const step = now => {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const current = Math.max(1, Math.round(eased * target));
+      dd.textContent = `${prefix}${current}${suffix}`;
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      } else {
+        dd.textContent = raw;
+      }
+    };
+    requestAnimationFrame(step);
+  });
+}
