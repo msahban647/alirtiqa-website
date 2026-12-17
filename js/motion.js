@@ -32,7 +32,7 @@ if (!reduceMotion && 'IntersectionObserver' in window && revealTargets.length) {
 }
 
 // Hero stats subtle count-up on load (respects reduced motion)
-const statValues = document.querySelectorAll('.home-stats dd');
+const statValues = document.querySelectorAll('.home-stats dd, .hero-stat-card .val');
 if (!reduceMotion && statValues.length) {
   statValues.forEach(dd => {
     const raw = dd.textContent.trim();

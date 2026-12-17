@@ -672,6 +672,22 @@ html.has-reveal .scroll-reveal.is-visible {
   border-color: var(--accent);
   box-shadow: 0 12px 28px rgba(0, 0, 0, .18);
 }
+.flow-step .flow-step-icon {
+  transition: transform 220ms cubic-bezier(.2,.65,.25,1), background-color 220ms ease, color 220ms ease, border-color 220ms ease;
+}
+.flow-step:hover {
+  transform: translateX(4px);
+  border-color: var(--accent);
+}
+.flow-step:hover .flow-step-icon {
+  background: var(--accent);
+  color: var(--btn-primary-text);
+  border-color: var(--accent);
+  transform: scale(1.06);
+}
+html[dir="rtl"] .flow-step:hover {
+  transform: translateX(-4px);
+}
 .schematic .node circle, .schematic .node text { transition: fill 220ms ease, stroke 220ms ease; }
 .product-page .faq-item.open { border-color: var(--accent); }
 
