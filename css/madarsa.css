@@ -21,8 +21,9 @@
   font: 600 1rem var(--sans);
   cursor: pointer;
 }
-.product-page .faq-question span { color: var(--accent); font-size: 1.35rem; transition: transform 260ms cubic-bezier(.2,.65,.25,1); }
-.product-page .faq-item.open .faq-question span { transform: rotate(45deg); }
+.product-page .faq-question span { color: var(--accent); font-size: 1.35rem; }
+.product-page .faq-question span[aria-hidden="true"] { transition: transform 260ms cubic-bezier(.2,.65,.25,1); }
+.product-page .faq-item.open .faq-question span[aria-hidden="true"] { transform: rotate(45deg); }
 .product-page .faq-answer {
   display: grid;
   grid-template-rows: 0fr;
@@ -54,7 +55,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .product-page .faq-question span,
+  .product-page .faq-question span[aria-hidden="true"],
   .product-page .faq-answer,
   .product-page .faq-answer > * { transition: none; }
 }

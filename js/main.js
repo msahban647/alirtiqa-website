@@ -13,6 +13,7 @@ const productValues = {
   'qurbani-management': 'Qurbani Management Software',
   'employee-attendance': 'Employee Attendance System',
   'database-backup-restore': 'Database Backup & Restore Utility',
+  'irtiqa-e-taleem': 'Irtiqa-e-Taleem',
   'madarsa-management': 'Madarsa Management System'
 };
 const inquiryProductSelect = document.getElementById('inq-product');

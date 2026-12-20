@@ -82,7 +82,7 @@
         <dl class="home-stats">
           <div>
             <dt data-i18n="hero.stat1.label">Products listed</dt>
-            <dd data-i18n="hero.stat1.val">6</dd>
+            <dd data-i18n="hero.stat1.val">7</dd>
           </div>
           <div>
             <dt data-i18n="hero.stat4.label">Happy customers</dt>
@@ -102,7 +102,7 @@
       <div class="home-diagram">
         <svg viewBox="0 0 560 520" class="schematic" role="group" aria-labelledby="product-diagram-title product-diagram-description">
           <title id="product-diagram-title" data-i18n="diagram.title">Al-Irtiqa product links</title>
-          <desc id="product-diagram-description" data-i18n="diagram.desc">Select one of the six product circles around the Al-Irtiqa core to open its details page.</desc>
+          <desc id="product-diagram-description" data-i18n="diagram.desc">Select one of the seven product circles around the Al-Irtiqa core to open its details page.</desc>
           <defs>
             <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
               <path d="M 28 0 L 0 0 0 28" fill="none" stroke="var(--grid-line)" stroke-width="1" />
@@ -154,11 +154,12 @@
 
           <g class="links">
             <path d="M280,260 L280,55" />
-            <path d="M280,260 L458,158" />
-            <path d="M280,260 L458,363" />
-            <path d="M280,260 L280,465" />
-            <path d="M280,260 L102,363" />
-            <path d="M280,260 L102,158" />
+            <path d="M280,260 L440,132" />
+            <path d="M280,260 L480,306" />
+            <path d="M280,260 L369,445" />
+            <path d="M280,260 L191,445" />
+            <path d="M280,260 L80,306" />
+            <path d="M280,260 L120,132" />
           </g>
 
           <g class="core">
@@ -174,19 +175,22 @@
             </g>
           </a>
           <a class="product-node-link" href="pages/travel-agency.html" aria-label="Open Travel Agency ERP details" data-i18n-aria="diagram.node.trv">
-            <g class="node node-interactive" transform="translate(458,158)"><circle r="26" /><text y="5">TRV</text></g>
+            <g class="node node-interactive" transform="translate(440,132)"><circle r="26" /><text y="5">TRV</text></g>
           </a>
           <a class="product-node-link" href="pages/qurbani-management.html" aria-label="Open Qurbani Management Software details" data-i18n-aria="diagram.node.qrb">
-            <g class="node node-interactive" transform="translate(458,363)"><circle r="26" /><text y="5">QRB</text></g>
+            <g class="node node-interactive" transform="translate(480,306)"><circle r="26" /><text y="5">QRB</text></g>
           </a>
           <a class="product-node-link" href="pages/madarsa-management.html" aria-label="Open Madarsa Management System details" data-i18n-aria="diagram.node.mds">
-            <g class="node node-interactive" transform="translate(280,465)"><circle r="26" /><text y="5">MDS</text></g>
+            <g class="node node-interactive" transform="translate(369,445)"><circle r="26" /><text y="5">MDS</text></g>
           </a>
           <a class="product-node-link" href="pages/database-backup-restore.html" aria-label="Open Database Backup and Restore Utility details" data-i18n-aria="diagram.node.bkp">
-            <g class="node node-interactive" transform="translate(102,363)"><circle r="26" /><text y="5">BKP</text></g>
+            <g class="node node-interactive" transform="translate(191,445)"><circle r="26" /><text y="5">BKP</text></g>
           </a>
           <a class="product-node-link" href="pages/employee-attendance.html" aria-label="Open Employee Attendance System details" data-i18n-aria="diagram.node.atd">
-            <g class="node node-interactive" transform="translate(102,158)"><circle r="26" /><text y="5">ATD</text></g>
+            <g class="node node-interactive" transform="translate(80,306)"><circle r="26" /><text y="5">ATD</text></g>
+          </a>
+          <a class="product-node-link" href="pages/irtiqa-e-taleem.html" aria-label="Open Irtiqa-e-Taleem details" data-i18n-aria="diagram.node.iet">
+            <g class="node node-interactive" transform="translate(120,132)"><circle r="26" /><text y="5">IET</text></g>
           </a>
         </svg>
       </div>
@@ -331,6 +335,19 @@
           </a>
         </div>
       </article>
+      <article class="module module-interactive">
+        <a href="pages/irtiqa-e-taleem.html" tabindex="-1" aria-hidden="true">
+          <img src="images/irtiqa-e-taleem.png" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="module-body">
+          <div class="module-tag" data-i18n="p7.tag">Education ERP</div>
+          <h3><a href="pages/irtiqa-e-taleem.html" class="module-title-link" data-i18n-html="p7.title">Irtiqa-e-Taleem <span class="arrow">&rarr;</span></a></h3>
+          <p data-i18n="p7.desc">A bilingual web ERP for madrasas, schools, colleges and universities. Manage academics, campus services, finances and multiple branches.</p>
+          <a href="pages/irtiqa-e-taleem.html" class="module-cta-link">
+            <span data-i18n="p7.cta">Explore Irtiqa-e-Taleem</span><span class="arrow">&rarr;</span>
+          </a>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -416,6 +433,7 @@
               <option value="Qurbani Management Software" data-i18n="form.optQrb">Qurbani Management Software</option>
               <option value="Employee Attendance System" data-i18n="form.optAtd">Employee Attendance System</option>
               <option value="Database Backup & Restore Utility" data-i18n="form.optBkp">Database Backup &amp; Restore Utility</option>
+              <option value="Irtiqa-e-Taleem" data-i18n="form.optIet">Irtiqa-e-Taleem</option>
               <option value="Madarsa Management System" data-i18n="form.optMds">Madarsa Management System</option>
               <option value="Custom Software / Other" data-i18n="form.optCustom">Custom Software / Other</option>
             </select>

@@ -317,7 +317,9 @@ section { padding: 96px 24px; }
 .schematic:has(.product-node-link:nth-of-type(5):hover) .links path:nth-child(5),
 .schematic:has(.product-node-link:nth-of-type(5):focus-visible) .links path:nth-child(5),
 .schematic:has(.product-node-link:nth-of-type(6):hover) .links path:nth-child(6),
-.schematic:has(.product-node-link:nth-of-type(6):focus-visible) .links path:nth-child(6) {
+.schematic:has(.product-node-link:nth-of-type(6):focus-visible) .links path:nth-child(6),
+.schematic:has(.product-node-link:nth-of-type(7):hover) .links path:nth-child(7),
+.schematic:has(.product-node-link:nth-of-type(7):focus-visible) .links path:nth-child(7) {
   stroke: var(--accent);
   stroke-dashoffset: 0;
   filter: url(#pulse-glow);
